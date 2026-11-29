@@ -91,10 +91,10 @@
     "subscriptionId": "il-spam-blocklist"
   },
   {
-    "id": "5505ae166975cee3abf8e9146895a4ce",
+    "id": "742f6692f64916d43e02381c835104fe",
     "name": "Telemarketing",
     "ruleType": "phone_rule",
-    "phoneNumber": "+972528388528",
+    "phoneNumber": "+972503333385",
     "labelId": "telemarketing",
     "priority": 3,
     "action": "block",

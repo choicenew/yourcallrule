@@ -5911,3 +5911,8 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +4940855987690,PhoneBlock Europe Blocked,block,3,+4940855987690,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4915888360673,PhoneBlock Europe Blocked,block,3,+4915888360673,spamlikely,1,1,,phone_rule,phoneblock-eu
 +491634124612,PhoneBlock Europe Blocked,block,3,+491634124612,spamlikely,1,1,,phone_rule,phoneblock-eu
++491630390552,PhoneBlock Europe Blocked,block,3,+491630390552,spamlikely,1,1,,phone_rule,phoneblock-eu
++491630378039,PhoneBlock Europe Blocked,block,3,+491630378039,spamlikely,1,1,,phone_rule,phoneblock-eu
++4989708091850,PhoneBlock Europe Blocked,block,3,+4989708091850,spamlikely,1,1,,phone_rule,phoneblock-eu
++4915888638758,PhoneBlock Europe Blocked,block,3,+4915888638758,spamlikely,1,1,,phone_rule,phoneblock-eu
++4915888654463,PhoneBlock Europe Blocked,block,3,+4915888654463,spamlikely,1,1,,phone_rule,phoneblock-eu
