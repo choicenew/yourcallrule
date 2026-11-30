@@ -39,19 +39,6 @@
     "subscriptionId": "vi-spam-blocklist"
   },
   {
-    "id": "916a881bccbb3f96fc4dfcf4429c631f",
-    "name": "Telemarketing",
-    "ruleType": "phone_rule",
-    "phoneNumber": "+13407741441",
-    "labelId": "telemarketing",
-    "priority": 3,
-    "action": "block",
-    "isEnabled": 1,
-    "count": 2,
-    "avatar": "",
-    "subscriptionId": "vi-spam-blocklist"
-  },
-  {
     "id": "ae045e2a0ecc31571f84e8ead333a87c",
     "name": "Spam Call",
     "ruleType": "phone_rule",

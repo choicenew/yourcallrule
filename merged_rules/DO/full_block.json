@@ -247,19 +247,6 @@
     "subscriptionId": "do-spam-blocklist"
   },
   {
-    "id": "4bdc5c54171f1dc83bfc17b2860953a3",
-    "name": "Telemarketing",
-    "ruleType": "phone_rule",
-    "phoneNumber": "+18092531152",
-    "labelId": "telemarketing",
-    "priority": 3,
-    "action": "block",
-    "isEnabled": 1,
-    "count": 2,
-    "avatar": "",
-    "subscriptionId": "do-spam-blocklist"
-  },
-  {
     "id": "f1c974769a05e05f4725ccbba95999eb",
     "name": "Spam Call",
     "ruleType": "phone_rule",

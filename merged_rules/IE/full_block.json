@@ -78,19 +78,6 @@
     "subscriptionId": "ie-spam-blocklist"
   },
   {
-    "id": "8d6f2dfcd3a0163a60e18528a54ff74b",
-    "name": "Telemarketing",
-    "ruleType": "phone_rule",
-    "phoneNumber": "+353872401016",
-    "labelId": "telemarketing",
-    "priority": 3,
-    "action": "block",
-    "isEnabled": 1,
-    "count": 2,
-    "avatar": "",
-    "subscriptionId": "ie-spam-blocklist"
-  },
-  {
     "id": "d8b5f7562a978e7f661bcb2bdd7299e7",
     "name": "Telemarketing",
     "ruleType": "phone_rule",
