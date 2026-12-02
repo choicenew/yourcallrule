@@ -49203,5 +49203,44 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "1ebb6a5e8d0b591971264d0ef4fa04ec",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4932211074697",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "d68d17b74de51b8e1f2f01906abfc433",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4930318741372",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "9d9f4b5a2d214f3f2e20c43a275e4e7e",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4921181978313",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
   }
 ]

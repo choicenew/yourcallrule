@@ -1029,3 +1029,9 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 35280447764,Spam Call,block,3,35280447764,spamlikely,1,1,,phone_rule,opencallshield-co
 3128575314,Spam Call,block,3,3128575314,spamlikely,1,1,,phone_rule,opencallshield-co
 3127778965,Spam Call,block,3,3127778965,spamlikely,1,1,,phone_rule,opencallshield-co
+3112819823,Spam Call,block,3,3112819823,spamlikely,1,1,,phone_rule,opencallshield-co
+3170091960,Spam Call,block,3,3170091960,spamlikely,1,1,,phone_rule,opencallshield-co
+31610648676,Spam Call,block,3,31610648676,spamlikely,1,1,,phone_rule,opencallshield-co
+3133504396,Spam Call,block,3,3133504396,spamlikely,1,1,,phone_rule,opencallshield-co
+3009193927,Spam Call,block,3,3009193927,spamlikely,1,1,,phone_rule,opencallshield-co
+31610642493,Spam Call,block,3,31610642493,spamlikely,1,1,,phone_rule,opencallshield-co

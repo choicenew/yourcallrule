@@ -39,19 +39,6 @@
     "subscriptionId": "gb-spam-blocklist"
   },
   {
-    "id": "2d6d6e6bf51bd5618c8a8f3e56ba221b",
-    "name": "Telemarketing",
-    "ruleType": "phone_rule",
-    "phoneNumber": "+442036273550",
-    "labelId": "telemarketing",
-    "priority": 3,
-    "action": "block",
-    "isEnabled": 1,
-    "count": 2,
-    "avatar": "",
-    "subscriptionId": "gb-spam-blocklist"
-  },
-  {
     "id": "532ba8d66e6e3edc4dede881d91cdaed",
     "name": "Telemarketing",
     "ruleType": "phone_rule",
@@ -884,10 +871,10 @@
     "subscriptionId": "gb-spam-blocklist"
   },
   {
-    "id": "8055828dcf2e12095131c17c15354583",
+    "id": "7db5070bbce2f5733e0e4d3725a58242",
     "name": "Telemarketing",
     "ruleType": "phone_rule",
-    "phoneNumber": "+442038399993",
+    "phoneNumber": "+447449567999",
     "labelId": "telemarketing",
     "priority": 3,
     "action": "block",
@@ -4099,6 +4086,19 @@
     "name": "Spam Call",
     "ruleType": "phone_rule",
     "phoneNumber": "+441615647045",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "gb-spam-blocklist"
+  },
+  {
+    "id": "a2acc78c6dfed22474efc81f3d1c8bea",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+447886070403",
     "labelId": "spamlikely",
     "priority": 3,
     "action": "block",

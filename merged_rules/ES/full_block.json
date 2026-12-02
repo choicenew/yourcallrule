@@ -312,19 +312,6 @@
     "subscriptionId": "es-spam-blocklist"
   },
   {
-    "id": "00c76c3330b5d7d83b613641d0656286",
-    "name": "Telemarketing",
-    "ruleType": "phone_rule",
-    "phoneNumber": "+34935955780",
-    "labelId": "telemarketing",
-    "priority": 3,
-    "action": "block",
-    "isEnabled": 1,
-    "count": 2,
-    "avatar": "",
-    "subscriptionId": "es-spam-blocklist"
-  },
-  {
     "id": "c8978fa1d9571fe55c2e31842c3d6b18",
     "name": "Telemarketing",
     "ruleType": "phone_rule",

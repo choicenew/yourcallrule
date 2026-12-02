@@ -1144,6 +1144,19 @@
     "subscriptionId": "gr-spam-blocklist"
   },
   {
+    "id": "119519d488900e2adf00e140b504f7bb",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "3009193927",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "gr-spam-blocklist"
+  },
+  {
     "id": "f15cabf81dd390d5fb782aa1b3266e33",
     "name": "Spam Call",
     "ruleType": "phone_rule",

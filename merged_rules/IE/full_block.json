@@ -1,5 +1,18 @@
 [
   {
+    "id": "6213c6d31ebe27c797d7b67cb670e05a",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+35319036180",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "ie-spam-blocklist"
+  },
+  {
     "id": "1eeeb704acf6ac31c35362b6b668fb7a",
     "name": "Telemarketing",
     "ruleType": "phone_rule",
