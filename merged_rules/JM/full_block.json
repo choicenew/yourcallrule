@@ -65,19 +65,6 @@
     "subscriptionId": "jm-spam-blocklist"
   },
   {
-    "id": "c4e6954c04840e61033d56d58d03c270",
-    "name": "Telemarketing",
-    "ruleType": "phone_rule",
-    "phoneNumber": "+18765919806",
-    "labelId": "telemarketing",
-    "priority": 3,
-    "action": "block",
-    "isEnabled": 1,
-    "count": 2,
-    "avatar": "",
-    "subscriptionId": "jm-spam-blocklist"
-  },
-  {
     "id": "473f7ce749541729086abb5d8f02cd78",
     "name": "Spam Call",
     "ruleType": "phone_rule",

@@ -194036,5 +194036,18 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "py-spam-blocklist"
+  },
+  {
+    "id": "7d9d15779721557c4d89160f387205ea",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+595984387958",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "py-spam-blocklist"
   }
 ]

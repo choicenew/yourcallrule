@@ -455,6 +455,19 @@
     "subscriptionId": "pr-spam-blocklist"
   },
   {
+    "id": "92cb01b7b52155b8437e5e55021c1cde",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+17877222816",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "pr-spam-blocklist"
+  },
+  {
     "id": "afb77ffe12df55681244ec4397f46018",
     "name": "Telemarketing",
     "ruleType": "phone_rule",

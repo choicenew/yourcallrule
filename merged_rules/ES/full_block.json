@@ -325,19 +325,6 @@
     "subscriptionId": "es-spam-blocklist"
   },
   {
-    "id": "310fb583cea744a974574f983a24c772",
-    "name": "Telemarketing",
-    "ruleType": "phone_rule",
-    "phoneNumber": "+34951089389",
-    "labelId": "telemarketing",
-    "priority": 3,
-    "action": "block",
-    "isEnabled": 1,
-    "count": 2,
-    "avatar": "",
-    "subscriptionId": "es-spam-blocklist"
-  },
-  {
     "id": "1f90f96740e47858c501c626b0c78597",
     "name": "Telemarketing",
     "ruleType": "phone_rule",

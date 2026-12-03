@@ -468,6 +468,19 @@
     "subscriptionId": "mx-spam-blocklist"
   },
   {
+    "id": "9edaaef06b1927c7b3a86981df2f2610",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+523347704798",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "mx-spam-blocklist"
+  },
+  {
     "id": "a2ef30138ecac5eb4e584aacb4e73b68",
     "name": "Spam Call",
     "ruleType": "phone_rule",

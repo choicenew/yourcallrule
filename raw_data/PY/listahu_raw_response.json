@@ -238842,6 +238842,17 @@
       "added": "2026-12-01T15:43:42.301285-03:00",
       "votsi": 0,
       "votno": 0
+    },
+    {
+      "id": 22815,
+      "numero": "595984387958",
+      "tipo": "SPAM",
+      "screenshot": "/media/denuncias/595984387958_202612021117_Screenshot_20261202-111907_Phone.jpg",
+      "desc": "Llamadas insistentes",
+      "check": false,
+      "added": "2026-12-02T11:17:34.410521-03:00",
+      "votsi": 0,
+      "votno": 0
     }
   ],
   [
@@ -477687,6 +477698,17 @@
       "added": "2026-12-01T15:43:42.301285-03:00",
       "votsi": 0,
       "votno": 0
+    },
+    {
+      "id": 22815,
+      "numero": "595984387958",
+      "tipo": "SPAM",
+      "screenshot": "/media/denuncias/595984387958_202612021117_Screenshot_20261202-111907_Phone.jpg",
+      "desc": "Llamadas insistentes",
+      "check": false,
+      "added": "2026-12-02T11:17:34.410521-03:00",
+      "votsi": 0,
+      "votno": 0
     }
   ],
   [
@@ -716530,6 +716552,17 @@
       "desc": "Usa el  apellido de familiar",
       "check": false,
       "added": "2026-12-01T15:43:42.301285-03:00",
+      "votsi": 0,
+      "votno": 0
+    },
+    {
+      "id": 22815,
+      "numero": "595984387958",
+      "tipo": "SPAM",
+      "screenshot": "/media/denuncias/595984387958_202612021117_Screenshot_20261202-111907_Phone.jpg",
+      "desc": "Llamadas insistentes",
+      "check": false,
+      "added": "2026-12-02T11:17:34.410521-03:00",
       "votsi": 0,
       "votno": 0
     }
