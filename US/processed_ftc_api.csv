@@ -1,27 +1,27 @@
 id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subscriptionId
-+18666026293,"Reducing your debt (credit cards, mortgage, student loans)",block,3,+18666026293,robocall,1,1,,phone_rule,us-ftc-api
-+13262004808,Other,block,3,+13262004808,robocall,1,1,,phone_rule,us-ftc-api
-+16086368111,Dropped call or no message,block,3,+16086368111,robocall,1,1,,phone_rule,us-ftc-api
-+14242425801,"Calls pretending to be government, businesses, or family and friends",block,3,+14242425801,robocall,1,1,,phone_rule,us-ftc-api
-+18455609673,"Reducing your debt (credit cards, mortgage, student loans)",block,3,+18455609673,robocall,1,1,,phone_rule,us-ftc-api
-+18337313517,"Calls pretending to be government, businesses, or family and friends",block,3,+18337313517,robocall,1,1,,phone_rule,us-ftc-api
-+18338505206,"Reducing your debt (credit cards, mortgage, student loans)",block,3,+18338505206,robocall,1,1,,phone_rule,us-ftc-api
-+19388330131,Other,block,3,+19388330131,robocall,1,1,,phone_rule,us-ftc-api
-+12514166626,"Reducing your debt (credit cards, mortgage, student loans)",block,3,+12514166626,robocall,1,1,,phone_rule,us-ftc-api
-+15054079300,Other,block,3,+15054079300,robocall,1,1,,phone_rule,us-ftc-api
-+18882530084,"Reducing your debt (credit cards, mortgage, student loans)",block,3,+18882530084,robocall,1,1,,phone_rule,us-ftc-api
-+19172642033,"Reducing your debt (credit cards, mortgage, student loans)",block,3,+19172642033,robocall,1,1,,phone_rule,us-ftc-api
-+18448251521,Other,block,3,+18448251521,robocall,1,1,,phone_rule,us-ftc-api
-+18582245434,Dropped call or no message,block,3,+18582245434,robocall,1,1,,phone_rule,us-ftc-api
-+15053400021,Other,block,3,+15053400021,robocall,1,1,,phone_rule,us-ftc-api
-+19498100707,Other,block,3,+19498100707,robocall,1,1,,phone_rule,us-ftc-api
-+18337698217,Other,block,3,+18337698217,robocall,1,1,,phone_rule,us-ftc-api
-+18775671842,"Calls pretending to be government, businesses, or family and friends",block,3,+18775671842,robocall,1,1,,phone_rule,us-ftc-api
-+17193272068,Medical  & prescriptions,block,3,+17193272068,robocall,1,1,,phone_rule,us-ftc-api
-+19402518809,"Reducing your debt (credit cards, mortgage, student loans)",block,3,+19402518809,robocall,1,1,,phone_rule,us-ftc-api
-+13153757159,Warranties  & protection plans,block,3,+13153757159,robocall,1,1,,phone_rule,us-ftc-api
-+19186750883,Other,block,3,+19186750883,robocall,1,1,,phone_rule,us-ftc-api
-+12195161750,"Reducing your debt (credit cards, mortgage, student loans)",block,3,+12195161750,robocall,1,1,,phone_rule,us-ftc-api
++19804065313,Other,block,3,+19804065313,robocall,1,1,,phone_rule,us-ftc-api
++12244081929,"Reducing your debt (credit cards, mortgage, student loans)",block,3,+12244081929,robocall,1,1,,phone_rule,us-ftc-api
++18332790896,No Subject Provided,block,3,+18332790896,robocall,1,1,,phone_rule,us-ftc-api
++19132002834,Other,block,3,+19132002834,robocall,1,1,,phone_rule,us-ftc-api
++15613516867,No Subject Provided,block,3,+15613516867,robocall,1,1,,phone_rule,us-ftc-api
++13053610145,No Subject Provided,block,3,+13053610145,robocall,1,1,,phone_rule,us-ftc-api
++18008387971,No Subject Provided,block,3,+18008387971,robocall,1,1,,phone_rule,us-ftc-api
++16502155671,No Subject Provided,block,3,+16502155671,robocall,1,1,,phone_rule,us-ftc-api
++12132773105,Other,block,3,+12132773105,robocall,1,1,,phone_rule,us-ftc-api
++19098942306,"Reducing your debt (credit cards, mortgage, student loans)",block,3,+19098942306,robocall,1,1,,phone_rule,us-ftc-api
++18335146100,"Reducing your debt (credit cards, mortgage, student loans)",block,3,+18335146100,robocall,1,1,,phone_rule,us-ftc-api
++18559792368,Other,block,3,+18559792368,robocall,1,1,,phone_rule,us-ftc-api
++15189927256,No Subject Provided,block,3,+15189927256,robocall,1,1,,phone_rule,us-ftc-api
++12253999601,No Subject Provided,block,3,+12253999601,robocall,1,1,,phone_rule,us-ftc-api
++14059698291,Other,block,3,+14059698291,robocall,1,1,,phone_rule,us-ftc-api
++12139482429,Other,block,3,+12139482429,robocall,1,1,,phone_rule,us-ftc-api
++18335145801,No Subject Provided,block,3,+18335145801,robocall,1,1,,phone_rule,us-ftc-api
++12489272694,"Calls pretending to be government, businesses, or family and friends",block,3,+12489272694,robocall,1,1,,phone_rule,us-ftc-api
++16107193044,Other,block,3,+16107193044,robocall,1,1,,phone_rule,us-ftc-api
++18578106209,Other,block,3,+18578106209,robocall,1,1,,phone_rule,us-ftc-api
++19295834979,"Reducing your debt (credit cards, mortgage, student loans)",block,3,+19295834979,robocall,1,1,,phone_rule,us-ftc-api
++14059544564,Other,block,3,+14059544564,robocall,1,1,,phone_rule,us-ftc-api
++12702300047,Other,block,3,+12702300047,robocall,1,1,,phone_rule,us-ftc-api
 +15705351061,Dropped call or no message,block,3,+15705351061,robocall,1,1,,phone_rule,us-ftc-api
 +16362012100,Other,block,3,+16362012100,robocall,1,1,,phone_rule,us-ftc-api
 +15033584936,"Calls pretending to be government, businesses, or family and friends",block,3,+15033584936,robocall,1,1,,phone_rule,us-ftc-api

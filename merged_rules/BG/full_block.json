@@ -167,5 +167,18 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "bg-spam-blocklist"
+  },
+  {
+    "id": "0f754412d77f93ab419eaf8014e40d71",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+35956598766",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "bg-spam-blocklist"
   }
 ]

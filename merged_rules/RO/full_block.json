@@ -1,18 +1,5 @@
 [
   {
-    "id": "cdfa65fbb0949eb2ee21e79308e0192a",
-    "name": "Telemarketing",
-    "ruleType": "phone_rule",
-    "phoneNumber": "+40720007220",
-    "labelId": "telemarketing",
-    "priority": 3,
-    "action": "block",
-    "isEnabled": 1,
-    "count": 2,
-    "avatar": "",
-    "subscriptionId": "ro-spam-blocklist"
-  },
-  {
     "id": "6ccb15ddb49414f25eaca3c257cac629",
     "name": "Telemarketing",
     "ruleType": "phone_rule",
@@ -108,6 +95,19 @@
     "name": "Telemarketing",
     "ruleType": "phone_rule",
     "phoneNumber": "+40735329934",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "ro-spam-blocklist"
+  },
+  {
+    "id": "cdfa65fbb0949eb2ee21e79308e0192a",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+40720007220",
     "labelId": "telemarketing",
     "priority": 3,
     "action": "block",

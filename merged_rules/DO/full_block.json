@@ -1,5 +1,18 @@
 [
   {
+    "id": "4bdc5c54171f1dc83bfc17b2860953a3",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+18092531152",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "do-spam-blocklist"
+  },
+  {
     "id": "19f0c640abea0ea0c94bb67d0e7e653a",
     "name": "Telemarketing",
     "ruleType": "phone_rule",
@@ -238,19 +251,6 @@
     "name": "Telemarketing",
     "ruleType": "phone_rule",
     "phoneNumber": "+18099234711",
-    "labelId": "telemarketing",
-    "priority": 3,
-    "action": "block",
-    "isEnabled": 1,
-    "count": 2,
-    "avatar": "",
-    "subscriptionId": "do-spam-blocklist"
-  },
-  {
-    "id": "4bdc5c54171f1dc83bfc17b2860953a3",
-    "name": "Telemarketing",
-    "ruleType": "phone_rule",
-    "phoneNumber": "+18092531152",
     "labelId": "telemarketing",
     "priority": 3,
     "action": "block",

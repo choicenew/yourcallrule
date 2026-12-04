@@ -49437,5 +49437,83 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "29963eb388259386d6eea94913224cc6",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4974557884360",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "9f4746dcc3363a4873e326ce8e4152dc",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4930330755691",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "170ae240035b19bdd08c5c13bc39a27d",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4940228969732",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "b3ab7a4bd13345d408b96ea3678b658e",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4922198880711",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "5d8ff8ff552f04b2e220d4e0200be8c7",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4915888570158",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "c3a307a2b40353544e8874f181307cfd",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+493033075945",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
   }
 ]

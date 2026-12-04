@@ -101,27 +101,9 @@ id,name,action,priority,pattern,isEnabled,subscriptionId,ruleType
 ^\+?3318986\d*$,Saracroche: Ubicentrex,block,5,^\+?3318986\d*$,1,saracroche-fr-regex,regex
 ^\+?33189920\d*$,Saracroche: Iagility,block,5,^\+?33189920\d*$,1,saracroche-fr-regex,regex
 ^\+?33189921\d*$,Saracroche: Iagility,block,5,^\+?33189921\d*$,1,saracroche-fr-regex,regex
-^\+?33189922\d*$,Saracroche: Iagility,block,5,^\+?33189922\d*$,1,saracroche-fr-regex,regex
-^\+?33189923\d*$,Saracroche: Iagility,block,5,^\+?33189923\d*$,1,saracroche-fr-regex,regex
-^\+?33189924\d*$,Saracroche: Iagility,block,5,^\+?33189924\d*$,1,saracroche-fr-regex,regex
-^\+?33189925\d*$,Saracroche: Iagility,block,5,^\+?33189925\d*$,1,saracroche-fr-regex,regex
-^\+?33189926\d*$,Saracroche: Iagility,block,5,^\+?33189926\d*$,1,saracroche-fr-regex,regex
-^\+?33189927\d*$,Saracroche: Iagility,block,5,^\+?33189927\d*$,1,saracroche-fr-regex,regex
-^\+?33189928\d*$,Saracroche: Iagility,block,5,^\+?33189928\d*$,1,saracroche-fr-regex,regex
-^\+?33189929\d*$,Saracroche: Iagility,block,5,^\+?33189929\d*$,1,saracroche-fr-regex,regex
 ^\+?33189931\d*$,Saracroche: Iagility,block,5,^\+?33189931\d*$,1,saracroche-fr-regex,regex
-^\+?33189932\d*$,Saracroche: Iagility,block,5,^\+?33189932\d*$,1,saracroche-fr-regex,regex
-^\+?33189933\d*$,Saracroche: Iagility,block,5,^\+?33189933\d*$,1,saracroche-fr-regex,regex
 ^\+?33214650\d*$,Saracroche: Iagility,block,5,^\+?33214650\d*$,1,saracroche-fr-regex,regex
 ^\+?33214651\d*$,Saracroche: Iagility,block,5,^\+?33214651\d*$,1,saracroche-fr-regex,regex
-^\+?33214652\d*$,Saracroche: Iagility,block,5,^\+?33214652\d*$,1,saracroche-fr-regex,regex
-^\+?33214653\d*$,Saracroche: Iagility,block,5,^\+?33214653\d*$,1,saracroche-fr-regex,regex
-^\+?33214654\d*$,Saracroche: Iagility,block,5,^\+?33214654\d*$,1,saracroche-fr-regex,regex
-^\+?33214655\d*$,Saracroche: Iagility,block,5,^\+?33214655\d*$,1,saracroche-fr-regex,regex
-^\+?33214656\d*$,Saracroche: Iagility,block,5,^\+?33214656\d*$,1,saracroche-fr-regex,regex
-^\+?33214657\d*$,Saracroche: Iagility,block,5,^\+?33214657\d*$,1,saracroche-fr-regex,regex
-^\+?33214658\d*$,Saracroche: Iagility,block,5,^\+?33214658\d*$,1,saracroche-fr-regex,regex
-^\+?33214659\d*$,Saracroche: Iagility,block,5,^\+?33214659\d*$,1,saracroche-fr-regex,regex
 ^\+?3321901\d*$,Saracroche: Manifone,block,5,^\+?3321901\d*$,1,saracroche-fr-regex,regex
 ^\+?3321917\d*$,Saracroche: Iovox Ltd,block,5,^\+?3321917\d*$,1,saracroche-fr-regex,regex
 ^\+?33219385\d*$,Saracroche: Iagility,block,5,^\+?33219385\d*$,1,saracroche-fr-regex,regex
@@ -201,12 +183,6 @@ id,name,action,priority,pattern,isEnabled,subscriptionId,ruleType
 ^\+?33281033\d*$,Saracroche: Infinivox,block,5,^\+?33281033\d*$,1,saracroche-fr-regex,regex
 ^\+?33339072\d*$,Saracroche: Iagility,block,5,^\+?33339072\d*$,1,saracroche-fr-regex,regex
 ^\+?33339073\d*$,Saracroche: Iagility,block,5,^\+?33339073\d*$,1,saracroche-fr-regex,regex
-^\+?33339074\d*$,Saracroche: Iagility,block,5,^\+?33339074\d*$,1,saracroche-fr-regex,regex
-^\+?33339075\d*$,Saracroche: Iagility,block,5,^\+?33339075\d*$,1,saracroche-fr-regex,regex
-^\+?33339076\d*$,Saracroche: Iagility,block,5,^\+?33339076\d*$,1,saracroche-fr-regex,regex
-^\+?33339077\d*$,Saracroche: Iagility,block,5,^\+?33339077\d*$,1,saracroche-fr-regex,regex
-^\+?33339078\d*$,Saracroche: Iagility,block,5,^\+?33339078\d*$,1,saracroche-fr-regex,regex
-^\+?33339079\d*$,Saracroche: Iagility,block,5,^\+?33339079\d*$,1,saracroche-fr-regex,regex
 ^\+?33339582\d*$,Saracroche: Lineconnects,block,5,^\+?33339582\d*$,1,saracroche-fr-regex,regex
 ^\+?33339667\d*$,Saracroche: Infinivox,block,5,^\+?33339667\d*$,1,saracroche-fr-regex,regex
 ^\+?33339668\d*$,Saracroche: Infinivox,block,5,^\+?33339668\d*$,1,saracroche-fr-regex,regex
@@ -291,21 +267,8 @@ id,name,action,priority,pattern,isEnabled,subscriptionId,ruleType
 ^\+?33412410\d*$,Saracroche: Telyo,block,5,^\+?33412410\d*$,1,saracroche-fr-regex,regex
 ^\+?33412460\d*$,Saracroche: Iagility,block,5,^\+?33412460\d*$,1,saracroche-fr-regex,regex
 ^\+?33412461\d*$,Saracroche: Iagility,block,5,^\+?33412461\d*$,1,saracroche-fr-regex,regex
-^\+?33412462\d*$,Saracroche: Iagility,block,5,^\+?33412462\d*$,1,saracroche-fr-regex,regex
-^\+?33412463\d*$,Saracroche: Iagility,block,5,^\+?33412463\d*$,1,saracroche-fr-regex,regex
-^\+?33412464\d*$,Saracroche: Iagility,block,5,^\+?33412464\d*$,1,saracroche-fr-regex,regex
-^\+?33412465\d*$,Saracroche: Iagility,block,5,^\+?33412465\d*$,1,saracroche-fr-regex,regex
-^\+?33412466\d*$,Saracroche: Iagility,block,5,^\+?33412466\d*$,1,saracroche-fr-regex,regex
-^\+?33412467\d*$,Saracroche: Iagility,block,5,^\+?33412467\d*$,1,saracroche-fr-regex,regex
-^\+?33412468\d*$,Saracroche: Iagility,block,5,^\+?33412468\d*$,1,saracroche-fr-regex,regex
-^\+?33412469\d*$,Saracroche: Iagility,block,5,^\+?33412469\d*$,1,saracroche-fr-regex,regex
 ^\+?33412470\d*$,Saracroche: Iagility,block,5,^\+?33412470\d*$,1,saracroche-fr-regex,regex
 ^\+?33412471\d*$,Saracroche: Iagility,block,5,^\+?33412471\d*$,1,saracroche-fr-regex,regex
-^\+?33412472\d*$,Saracroche: Iagility,block,5,^\+?33412472\d*$,1,saracroche-fr-regex,regex
-^\+?33412473\d*$,Saracroche: Iagility,block,5,^\+?33412473\d*$,1,saracroche-fr-regex,regex
-^\+?33412474\d*$,Saracroche: Iagility,block,5,^\+?33412474\d*$,1,saracroche-fr-regex,regex
-^\+?33412475\d*$,Saracroche: Iagility,block,5,^\+?33412475\d*$,1,saracroche-fr-regex,regex
-^\+?33412476\d*$,Saracroche: Iagility,block,5,^\+?33412476\d*$,1,saracroche-fr-regex,regex
 ^\+?33420220\d*$,Saracroche: Cloud telecom,block,5,^\+?33420220\d*$,1,saracroche-fr-regex,regex
 ^\+?33420230\d*$,Saracroche: Lineconnects,block,5,^\+?33420230\d*$,1,saracroche-fr-regex,regex
 ^\+?33420261\d*$,Saracroche: Destiny global infra services,block,5,^\+?33420261\d*$,1,saracroche-fr-regex,regex
@@ -381,16 +344,8 @@ id,name,action,priority,pattern,isEnabled,subscriptionId,ruleType
 ^\+?33525455\d*$,Saracroche: Iagility,block,5,^\+?33525455\d*$,1,saracroche-fr-regex,regex
 ^\+?3352547\d*$,Saracroche: Plug and tel,block,5,^\+?3352547\d*$,1,saracroche-fr-regex,regex
 ^\+?33525535\d*$,Saracroche: Iagility,block,5,^\+?33525535\d*$,1,saracroche-fr-regex,regex
-^\+?33525536\d*$,Saracroche: Iagility,block,5,^\+?33525536\d*$,1,saracroche-fr-regex,regex
-^\+?33525537\d*$,Saracroche: Iagility,block,5,^\+?33525537\d*$,1,saracroche-fr-regex,regex
-^\+?33525538\d*$,Saracroche: Iagility,block,5,^\+?33525538\d*$,1,saracroche-fr-regex,regex
-^\+?33525539\d*$,Saracroche: Iagility,block,5,^\+?33525539\d*$,1,saracroche-fr-regex,regex
 ^\+?33525540\d*$,Saracroche: Iagility,block,5,^\+?33525540\d*$,1,saracroche-fr-regex,regex
 ^\+?33525541\d*$,Saracroche: Iagility,block,5,^\+?33525541\d*$,1,saracroche-fr-regex,regex
-^\+?33525542\d*$,Saracroche: Iagility,block,5,^\+?33525542\d*$,1,saracroche-fr-regex,regex
-^\+?33525543\d*$,Saracroche: Iagility,block,5,^\+?33525543\d*$,1,saracroche-fr-regex,regex
-^\+?33525544\d*$,Saracroche: Iagility,block,5,^\+?33525544\d*$,1,saracroche-fr-regex,regex
-^\+?33525545\d*$,Saracroche: Iagility,block,5,^\+?33525545\d*$,1,saracroche-fr-regex,regex
 ^\+?33525610\d*$,Saracroche: Ubicentrex,block,5,^\+?33525610\d*$,1,saracroche-fr-regex,regex
 ^\+?33525611\d*$,Saracroche: Ubicentrex,block,5,^\+?33525611\d*$,1,saracroche-fr-regex,regex
 ^\+?33525612\d*$,Saracroche: Ubicentrex,block,5,^\+?33525612\d*$,1,saracroche-fr-regex,regex

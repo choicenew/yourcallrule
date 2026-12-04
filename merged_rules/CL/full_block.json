@@ -143,6 +143,19 @@
     "subscriptionId": "cl-spam-blocklist"
   },
   {
+    "id": "f8a8d3e3c0b7b8d76bec89a3d11fea08",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+56952202521",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "cl-spam-blocklist"
+  },
+  {
     "id": "0cec1f4cd95ab0cf5512d99feff92765",
     "name": "Spam Call",
     "ruleType": "phone_rule",
