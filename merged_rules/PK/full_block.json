@@ -572,6 +572,19 @@
     "subscriptionId": "pk-spam-blocklist"
   },
   {
+    "id": "c4f696ace804559df5612eb898eb221a",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+923140532005",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "pk-spam-blocklist"
+  },
+  {
     "id": "8036ac82180dda6e20f5ef55ddedd16a",
     "name": "Spam Call",
     "ruleType": "phone_rule",

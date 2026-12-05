@@ -238853,6 +238853,28 @@
       "added": "2026-12-02T11:17:34.410521-03:00",
       "votsi": 0,
       "votno": 0
+    },
+    {
+      "id": 22816,
+      "numero": "595987292201",
+      "tipo": "Estafa",
+      "screenshot": "/media/denuncias/595987292201_202612041401_IMG_3003.png",
+      "desc": "Se hacen pasar por senacsa, \r\nTambién está ganadería Eva,",
+      "check": false,
+      "added": "2026-12-04T14:01:44.177460-03:00",
+      "votsi": 0,
+      "votno": 0
+    },
+    {
+      "id": 22817,
+      "numero": "595991304210",
+      "tipo": "Estafa",
+      "screenshot": "/media/denuncias/595991304210_202612041406_IMG_3004.png",
+      "desc": "Se hizo pasar por el Arq. Angel Medina Presidente del CAP",
+      "check": false,
+      "added": "2026-12-04T14:06:27.019174-03:00",
+      "votsi": 0,
+      "votno": 0
     }
   ],
   [
@@ -477709,6 +477731,28 @@
       "added": "2026-12-02T11:17:34.410521-03:00",
       "votsi": 0,
       "votno": 0
+    },
+    {
+      "id": 22816,
+      "numero": "595987292201",
+      "tipo": "Estafa",
+      "screenshot": "/media/denuncias/595987292201_202612041401_IMG_3003.png",
+      "desc": "Se hacen pasar por senacsa, \r\nTambién está ganadería Eva,",
+      "check": false,
+      "added": "2026-12-04T14:01:44.177460-03:00",
+      "votsi": 0,
+      "votno": 0
+    },
+    {
+      "id": 22817,
+      "numero": "595991304210",
+      "tipo": "Estafa",
+      "screenshot": "/media/denuncias/595991304210_202612041406_IMG_3004.png",
+      "desc": "Se hizo pasar por el Arq. Angel Medina Presidente del CAP",
+      "check": false,
+      "added": "2026-12-04T14:06:27.019174-03:00",
+      "votsi": 0,
+      "votno": 0
     }
   ],
   [
@@ -716563,6 +716607,28 @@
       "desc": "Llamadas insistentes",
       "check": false,
       "added": "2026-12-02T11:17:34.410521-03:00",
+      "votsi": 0,
+      "votno": 0
+    },
+    {
+      "id": 22816,
+      "numero": "595987292201",
+      "tipo": "Estafa",
+      "screenshot": "/media/denuncias/595987292201_202612041401_IMG_3003.png",
+      "desc": "Se hacen pasar por senacsa, \r\nTambién está ganadería Eva,",
+      "check": false,
+      "added": "2026-12-04T14:01:44.177460-03:00",
+      "votsi": 0,
+      "votno": 0
+    },
+    {
+      "id": 22817,
+      "numero": "595991304210",
+      "tipo": "Estafa",
+      "screenshot": "/media/denuncias/595991304210_202612041406_IMG_3004.png",
+      "desc": "Se hizo pasar por el Arq. Angel Medina Presidente del CAP",
+      "check": false,
+      "added": "2026-12-04T14:06:27.019174-03:00",
       "votsi": 0,
       "votno": 0
     }

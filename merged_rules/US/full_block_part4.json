@@ -1,31 +1,5 @@
 [
   {
-    "id": "5a05915a7c4e62107051be01d0a4daf1",
-    "name": "Spam Call",
-    "ruleType": "phone_rule",
-    "phoneNumber": "+19417709972",
-    "labelId": "spamlikely",
-    "priority": 3,
-    "action": "block",
-    "isEnabled": 1,
-    "count": 1,
-    "avatar": "",
-    "subscriptionId": "us-spam-blocklist"
-  },
-  {
-    "id": "a4bef133d207e1faf2be2f412cf01734",
-    "name": "Spam Call",
-    "ruleType": "phone_rule",
-    "phoneNumber": "+18887688323",
-    "labelId": "spamlikely",
-    "priority": 3,
-    "action": "block",
-    "isEnabled": 1,
-    "count": 1,
-    "avatar": "",
-    "subscriptionId": "us-spam-blocklist"
-  },
-  {
     "id": "ba04cee5ab9741a01c48c4bedfc30af2",
     "name": "Spam Call",
     "ruleType": "phone_rule",

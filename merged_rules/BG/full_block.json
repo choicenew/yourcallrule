@@ -180,5 +180,31 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "bg-spam-blocklist"
+  },
+  {
+    "id": "6fd6f016b39d03244e7f94830984f92e",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+35956598764",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "bg-spam-blocklist"
+  },
+  {
+    "id": "9236045a9a35e57686fa9a105941c335",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+35952703154",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "bg-spam-blocklist"
   }
 ]

@@ -234,6 +234,19 @@
     "subscriptionId": "sg-spam-blocklist"
   },
   {
+    "id": "def425c0f14563d982c45b84223553a8",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+6586019806",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "sg-spam-blocklist"
+  },
+  {
     "id": "4463bd091cfe801ff44e0e064d853cee",
     "name": "Spam Call",
     "ruleType": "phone_rule",
