@@ -6137,3 +6137,5 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +4921130194010,PhoneBlock Europe Blocked,block,3,+4921130194010,spamlikely,1,1,,phone_rule,phoneblock-eu
 +35952703154,PhoneBlock Europe Blocked,block,3,+35952703154,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4915888629548,PhoneBlock Europe Blocked,block,3,+4915888629548,spamlikely,1,1,,phone_rule,phoneblock-eu
++4921514475381,PhoneBlock Europe Blocked,block,3,+4921514475381,spamlikely,1,1,,phone_rule,phoneblock-eu
++491635256193,PhoneBlock Europe Blocked,block,3,+491635256193,spamlikely,1,1,,phone_rule,phoneblock-eu
