@@ -6139,3 +6139,6 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +4915888629548,PhoneBlock Europe Blocked,block,3,+4915888629548,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4921514475381,PhoneBlock Europe Blocked,block,3,+4921514475381,spamlikely,1,1,,phone_rule,phoneblock-eu
 +491635256193,PhoneBlock Europe Blocked,block,3,+491635256193,spamlikely,1,1,,phone_rule,phoneblock-eu
++4921519644987,PhoneBlock Europe Blocked,block,3,+4921519644987,spamlikely,1,1,,phone_rule,phoneblock-eu
++4981317999817,PhoneBlock Europe Blocked,block,3,+4981317999817,spamlikely,1,1,,phone_rule,phoneblock-eu
++49721509531157,PhoneBlock Europe Blocked,block,3,+49721509531157,spamlikely,1,1,,phone_rule,phoneblock-eu

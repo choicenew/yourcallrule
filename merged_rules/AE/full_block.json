@@ -219,5 +219,18 @@
     "count": 2,
     "avatar": "",
     "subscriptionId": "ae-spam-blocklist"
+  },
+  {
+    "id": "b92bdc7864f23e7ff43be8cdc7f64ee5",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+971509914791",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "ae-spam-blocklist"
   }
 ]

@@ -49788,5 +49788,44 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "d80a8ee0127c9e1d3a3edb24ad42cd07",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4921519644987",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "19efa4f0232040efa81772479f3904b8",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4981317999817",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "4d015101b3b3e87e14e18119407c4cee",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+49721509531157",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
   }
 ]

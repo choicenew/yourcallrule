@@ -39,10 +39,10 @@
     "subscriptionId": "tr-spam-blocklist"
   },
   {
-    "id": "56b97a799d4413d9ceb85ef5c0459645",
+    "id": "fbbf426bdce8175a4776e301577e357d",
     "name": "Telemarketing",
     "ruleType": "phone_rule",
-    "phoneNumber": "+905364129779",
+    "phoneNumber": "+905392717759",
     "labelId": "telemarketing",
     "priority": 3,
     "action": "block",

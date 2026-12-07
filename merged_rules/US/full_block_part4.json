@@ -1,5 +1,44 @@
 [
   {
+    "id": "4ad7da519317d426b0d049e22a495042",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+16313549515",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "us-spam-blocklist"
+  },
+  {
+    "id": "dcba055eaa19a0b408ed9ac577bb4336",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+17372533412",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "us-spam-blocklist"
+  },
+  {
+    "id": "a4095d5fc4134628dbeb38ee72601345",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+18557890230",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "us-spam-blocklist"
+  },
+  {
     "id": "a5acd0baa90e6d89bc35cd127f4ae1fb",
     "name": "Spam Call",
     "ruleType": "phone_rule",
