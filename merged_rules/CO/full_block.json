@@ -546,6 +546,19 @@
     "subscriptionId": "co-spam-blocklist"
   },
   {
+    "id": "21779c95c7a4e185c840fb898005961d",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "573261029180",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "co-spam-blocklist"
+  },
+  {
     "id": "ca16f3f2f5ad26a12dc9cffe4f010ee9",
     "name": "Spam Call",
     "ruleType": "phone_rule",

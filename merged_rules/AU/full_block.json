@@ -13,10 +13,10 @@
     "subscriptionId": "au-spam-blocklist"
   },
   {
-    "id": "b5852285d41dfb4436f084e91fc39a48",
+    "id": "b33664b4d8c32d8b2e7a473f89d700bb",
     "name": "Telemarketing",
     "ruleType": "phone_rule",
-    "phoneNumber": "+61280088336",
+    "phoneNumber": "+61417514972",
     "labelId": "telemarketing",
     "priority": 3,
     "action": "block",

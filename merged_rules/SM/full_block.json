@@ -1,0 +1,15 @@
+[
+  {
+    "id": "7605566c2cbe2c0c99037512094b92b2",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "37834377840",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "sm-spam-blocklist"
+  }
+]

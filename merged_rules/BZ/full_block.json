@@ -1,9 +1,9 @@
 [
   {
-    "id": "7fc393adf4c820c8c64752d48f7bcf94",
+    "id": "e0b02116f9232d2a3673e65b9fecd110",
     "name": "Telemarketing",
     "ruleType": "phone_rule",
-    "phoneNumber": "+5012232868",
+    "phoneNumber": "+5016104660",
     "labelId": "telemarketing",
     "priority": 3,
     "action": "block",

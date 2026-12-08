@@ -1157,6 +1157,45 @@
     "subscriptionId": "gr-spam-blocklist"
   },
   {
+    "id": "bcb90b07ece45f28eb5c9bf99b626bd3",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "3009190368",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "gr-spam-blocklist"
+  },
+  {
+    "id": "2477c08fbd065c99881c00be68c55e73",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "3009197740",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "gr-spam-blocklist"
+  },
+  {
+    "id": "b3d5a1f8fa105018a7d5890a19f11043",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "3028550651",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "gr-spam-blocklist"
+  },
+  {
     "id": "f15cabf81dd390d5fb782aa1b3266e33",
     "name": "Spam Call",
     "ruleType": "phone_rule",

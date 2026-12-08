@@ -11,5 +11,18 @@
     "count": 2,
     "avatar": "",
     "subscriptionId": "hr-spam-blocklist"
+  },
+  {
+    "id": "38e921f8b8ac0988ced59d7e1a891f56",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "38581484046",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "hr-spam-blocklist"
   }
 ]

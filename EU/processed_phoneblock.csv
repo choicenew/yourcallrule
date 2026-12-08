@@ -6142,3 +6142,10 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +4921519644987,PhoneBlock Europe Blocked,block,3,+4921519644987,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4981317999817,PhoneBlock Europe Blocked,block,3,+4981317999817,spamlikely,1,1,,phone_rule,phoneblock-eu
 +49721509531157,PhoneBlock Europe Blocked,block,3,+49721509531157,spamlikely,1,1,,phone_rule,phoneblock-eu
++494029999262,PhoneBlock Europe Blocked,block,3,+494029999262,spamlikely,1,1,,phone_rule,phoneblock-eu
++4940756747182,PhoneBlock Europe Blocked,block,3,+4940756747182,spamlikely,1,1,,phone_rule,phoneblock-eu
++4920366889170,PhoneBlock Europe Blocked,block,3,+4920366889170,spamlikely,1,1,,phone_rule,phoneblock-eu
++4921195588769,PhoneBlock Europe Blocked,block,3,+4921195588769,spamlikely,1,1,,phone_rule,phoneblock-eu
++4915888621250,PhoneBlock Europe Blocked,block,3,+4915888621250,spamlikely,1,1,,phone_rule,phoneblock-eu
++4921616848823,PhoneBlock Europe Blocked,block,3,+4921616848823,spamlikely,1,1,,phone_rule,phoneblock-eu
++4915888363139,PhoneBlock Europe Blocked,block,3,+4915888363139,spamlikely,1,1,,phone_rule,phoneblock-eu
