@@ -494,6 +494,19 @@
     "subscriptionId": "pr-spam-blocklist"
   },
   {
+    "id": "713b34c6686c9d7c2f20fef8b9d999cd",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+17879995050",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "pr-spam-blocklist"
+  },
+  {
     "id": "7ddb711d9cfcbe196645d478226f5331",
     "name": "Telemarketing",
     "ruleType": "phone_rule",

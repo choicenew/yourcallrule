@@ -6240,6 +6240,19 @@
     "subscriptionId": "global-spam-blocklist"
   },
   {
+    "id": "a90b94f6f0876010e2269878c1fef009",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+15555558888",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "global-spam-blocklist"
+  },
+  {
     "id": "55ea7b726fe0863e96d0595927544272",
     "name": "Spam Call",
     "ruleType": "phone_rule",
