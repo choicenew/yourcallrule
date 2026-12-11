@@ -141,5 +141,18 @@
     "count": 2,
     "avatar": "",
     "subscriptionId": "ee-spam-blocklist"
+  },
+  {
+    "id": "18e0917de7ce274fe079cc2ac581eaec",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+37254360430",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "ee-spam-blocklist"
   }
 ]
