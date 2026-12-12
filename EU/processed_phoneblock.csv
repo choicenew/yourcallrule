@@ -6222,3 +6222,9 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +4968518649864,PhoneBlock Europe Blocked,block,3,+4968518649864,spamlikely,1,1,,phone_rule,phoneblock-eu
 +442922541009,PhoneBlock Europe Blocked,block,3,+442922541009,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4940756747131,PhoneBlock Europe Blocked,block,3,+4940756747131,spamlikely,1,1,,phone_rule,phoneblock-eu
++4989896798259,PhoneBlock Europe Blocked,block,3,+4989896798259,spamlikely,1,1,,phone_rule,phoneblock-eu
++4930330755699,PhoneBlock Europe Blocked,block,3,+4930330755699,spamlikely,1,1,,phone_rule,phoneblock-eu
++4940363654122,PhoneBlock Europe Blocked,block,3,+4940363654122,spamlikely,1,1,,phone_rule,phoneblock-eu
++491630371802,PhoneBlock Europe Blocked,block,3,+491630371802,spamlikely,1,1,,phone_rule,phoneblock-eu
++4921130194303,PhoneBlock Europe Blocked,block,3,+4921130194303,spamlikely,1,1,,phone_rule,phoneblock-eu
++4930330755611,PhoneBlock Europe Blocked,block,3,+4930330755611,spamlikely,1,1,,phone_rule,phoneblock-eu

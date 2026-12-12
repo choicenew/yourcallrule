@@ -559,6 +559,19 @@
     "subscriptionId": "co-spam-blocklist"
   },
   {
+    "id": "73dfc86036b3ed50679b245674f1d22c",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+573165596264",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "co-spam-blocklist"
+  },
+  {
     "id": "ca16f3f2f5ad26a12dc9cffe4f010ee9",
     "name": "Spam Call",
     "ruleType": "phone_rule",

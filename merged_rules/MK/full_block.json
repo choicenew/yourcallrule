@@ -24,5 +24,18 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "mk-spam-blocklist"
+  },
+  {
+    "id": "8f560e771e58ce16953cdce2b7cc55c1",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "38974091349",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "mk-spam-blocklist"
   }
 ]

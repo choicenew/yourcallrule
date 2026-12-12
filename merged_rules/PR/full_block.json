@@ -520,19 +520,6 @@
     "subscriptionId": "pr-spam-blocklist"
   },
   {
-    "id": "098775dce34b082d46e24f6fd3004172",
-    "name": "Telemarketing",
-    "ruleType": "phone_rule",
-    "phoneNumber": "+17873469686",
-    "labelId": "telemarketing",
-    "priority": 3,
-    "action": "block",
-    "isEnabled": 1,
-    "count": 2,
-    "avatar": "",
-    "subscriptionId": "pr-spam-blocklist"
-  },
-  {
     "id": "99a290b14400ed586229511f5e13f7b9",
     "name": "Spam Call",
     "ruleType": "phone_rule",
