@@ -6188,6 +6188,58 @@
     "subscriptionId": "global-spam-blocklist"
   },
   {
+    "id": "e9bab84904efd3d2d13de2a3402070a9",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "03573190370289",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "global-spam-blocklist"
+  },
+  {
+    "id": "f0a08f0b52505a2704b7b1aef0164b20",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "03268045581",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "global-spam-blocklist"
+  },
+  {
+    "id": "a83296b26cd5c5628c54bd9092392cc7",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "03277948674",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "global-spam-blocklist"
+  },
+  {
+    "id": "41f7e8c19be14d376a136e252584620e",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "03573198462410",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "global-spam-blocklist"
+  },
+  {
     "id": "3065a0ee0a7cf22ad6d03d4f30bd32db",
     "name": "Spam Call",
     "ruleType": "phone_rule",

@@ -1,6 +1,6 @@
 {
   "config_version": "1.0.0",
-  "last_updated": "2026-12-11T00:42:15Z",
+  "last_updated": "2026-12-12T00:53:07Z",
   "update_strategy": {
     "sync_interval_hours": 24,
     "allow_cellular_download": false,
@@ -318,8 +318,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/US/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/US/full_block.json",
-      "checksum_sha256": "093470e8fe9ddf383cd09f62909330f0050c0405cea473360faadf093049b9da",
-      "total_rules": 90554,
+      "checksum_sha256": "de93dde90c41efff234a8399c5c3b291cc8a67de3883117dcba6d1bb05ef0156",
+      "total_rules": 90327,
       "priority": 3,
       "is_enabled": true
     },
@@ -333,8 +333,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/CA/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/CA/full_block.json",
-      "checksum_sha256": "5cf6b7077a356a2ddf1d20cb83c6ee6f62c8c1aa776aae9beb2cf2772b9733d3",
-      "total_rules": 2028,
+      "checksum_sha256": "86aba5abcb54fb9ba906f9619f9bda931cbf1980f7acd3aeedc16094151b606c",
+      "total_rules": 2005,
       "priority": 3,
       "is_enabled": true
     },
@@ -438,8 +438,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/ES/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/ES/full_block.json",
-      "checksum_sha256": "e5b17a857cabc08401a77d3eb1d9647328aee6513a94157e5fd92330b6286c73",
-      "total_rules": 44,
+      "checksum_sha256": "9e28fb2e154275625a5ce8dabf6a5b8bf7654597a4a5f1c532a300eb76bb7ec9",
+      "total_rules": 46,
       "priority": 3,
       "is_enabled": true
     },
@@ -483,8 +483,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/GB/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/GB/full_block.json",
-      "checksum_sha256": "a8098ee3ae69a817da3de594e34f7513a65f9d8fdb36ed27a7f1c75331124d9c",
-      "total_rules": 317,
+      "checksum_sha256": "e7e30334cef15453070474cddfc13aa3a98e018cacde9000a1eaa6e31283358e",
+      "total_rules": 319,
       "priority": 3,
       "is_enabled": true
     },
@@ -513,8 +513,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/BE/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/BE/full_block.json",
-      "checksum_sha256": "8da5cc7a676dd73aed816a10027e85469686d8b60aa54859b69b12de05d32037",
-      "total_rules": 172,
+      "checksum_sha256": "a7c29505fbf5c8bb7aeb85760d1e441c8ae05acb796574fd4d1da06191c66a43",
+      "total_rules": 173,
       "priority": 3,
       "is_enabled": true
     },
@@ -1113,8 +1113,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/PY/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/PY/full_block.json",
-      "checksum_sha256": "6a05e9f0dafb9a0335ebab34a7a181e976d2714045aeda58bd3e06bf4c15c2ad",
-      "total_rules": 14928,
+      "checksum_sha256": "4058bfa328b8fbfe271ed50344dfb78dcf54e1ee2e7cd0bc2195ef07de527689",
+      "total_rules": 14930,
       "priority": 3,
       "is_enabled": true
     },
@@ -1293,8 +1293,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/NL/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/NL/full_block.json",
-      "checksum_sha256": "f1bf05f1a89a23285ffb5cf1a67a10e3a0d813cc13ed57062797151aa33b2c32",
-      "total_rules": 384,
+      "checksum_sha256": "4c43c8b9167b76edc58fc78ccbdfb85525b43e932f5437e7484a644cac582b11",
+      "total_rules": 386,
       "priority": 3,
       "is_enabled": true
     },
@@ -1383,8 +1383,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/DE/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/DE/full_block.json",
-      "checksum_sha256": "3a9b34fa1e4d457dc1a1ae782b6aacfab4efc3a811f22eb58257d3c50d88c390",
-      "total_rules": 3857,
+      "checksum_sha256": "ddd4a8a9975f2d4b346ae3a8b329908134215f662c078c5d7b5f80f3a50067a2",
+      "total_rules": 3861,
       "priority": 3,
       "is_enabled": true
     },
@@ -1983,8 +1983,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/DK/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/DK/full_block.json",
-      "checksum_sha256": "0175e6be91e154d686851a0e0849d67a7f56acf6ae953f07aee4902f4dba65d5",
-      "total_rules": 12,
+      "checksum_sha256": "5c59b139fde8c79f9fd165788f83ac0433d8186ecf4d54dc9b370d7f89ed9061",
+      "total_rules": 13,
       "priority": 3,
       "is_enabled": true
     },
@@ -2583,8 +2583,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/GLOBAL/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/GLOBAL/full_block.json",
-      "checksum_sha256": "251250a8f67560692ba28fda8799205835d56e900b6b161ebf7b9638c0147bbe",
-      "total_rules": 750,
+      "checksum_sha256": "9a3464837e0d12d9c6b8f5e760f206f7be9b85bc9d978c0fafd998f1a5b0cd06",
+      "total_rules": 754,
       "priority": 3,
       "is_enabled": true
     },

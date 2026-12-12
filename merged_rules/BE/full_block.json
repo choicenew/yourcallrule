@@ -2119,6 +2119,19 @@
     "subscriptionId": "be-spam-blocklist"
   },
   {
+    "id": "35296d113962a9d4a62b2fd5c2a37a3c",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "3210213724",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "be-spam-blocklist"
+  },
+  {
     "id": "c4d09acb5178d95e3fca459be47c8b9c",
     "name": "Spam Call",
     "ruleType": "phone_rule",

@@ -4119,5 +4119,31 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "gb-spam-blocklist"
+  },
+  {
+    "id": "e7620fea01cc069c55b572a2d831f87f",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+441615648392",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "gb-spam-blocklist"
+  },
+  {
+    "id": "8693a5b88f867889fb05970d47301c1b",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+442922541009",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "gb-spam-blocklist"
   }
 ]

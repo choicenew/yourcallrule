@@ -194062,5 +194062,31 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "py-spam-blocklist"
+  },
+  {
+    "id": "43d753f727f2a811dfeec2f5d11b1b82",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+595982393082",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "py-spam-blocklist"
+  },
+  {
+    "id": "99d786e42d8f68ab7dbbe01c73fee56d",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+595991522421",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "py-spam-blocklist"
   }
 ]

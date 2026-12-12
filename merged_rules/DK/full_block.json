@@ -117,6 +117,19 @@
     "subscriptionId": "dk-spam-blocklist"
   },
   {
+    "id": "878ef6cd88db7136b922813cea24d9cb",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4560505004",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "dk-spam-blocklist"
+  },
+  {
     "id": "f59cdb83befb6dbde62d0f09d48fe56f",
     "name": "Spam Call",
     "ruleType": "phone_rule",

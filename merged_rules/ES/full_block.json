@@ -468,6 +468,19 @@
     "subscriptionId": "es-spam-blocklist"
   },
   {
+    "id": "40e16359c3ab46996868266284be42b0",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+34676781398",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "es-spam-blocklist"
+  },
+  {
     "id": "b002f648deadc5d4f75096211c157271",
     "name": "Spam Call",
     "ruleType": "phone_rule",
@@ -498,6 +511,19 @@
     "name": "Spam Call",
     "ruleType": "phone_rule",
     "phoneNumber": "34732442489",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "es-spam-blocklist"
+  },
+  {
+    "id": "c16bc04760c21f7fbb4a787254683cf5",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "34911223984",
     "labelId": "spamlikely",
     "priority": 3,
     "action": "block",

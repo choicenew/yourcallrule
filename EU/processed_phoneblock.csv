@@ -6216,3 +6216,9 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +4917613855278,PhoneBlock Europe Blocked,block,3,+4917613855278,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4940756747151,PhoneBlock Europe Blocked,block,3,+4940756747151,spamlikely,1,1,,phone_rule,phoneblock-eu
 +494085599816,PhoneBlock Europe Blocked,block,3,+494085599816,spamlikely,1,1,,phone_rule,phoneblock-eu
++441615648392,PhoneBlock Europe Blocked,block,3,+441615648392,spamlikely,1,1,,phone_rule,phoneblock-eu
++4930318746008,PhoneBlock Europe Blocked,block,3,+4930318746008,spamlikely,1,1,,phone_rule,phoneblock-eu
++4969200940050,PhoneBlock Europe Blocked,block,3,+4969200940050,spamlikely,1,1,,phone_rule,phoneblock-eu
++4968518649864,PhoneBlock Europe Blocked,block,3,+4968518649864,spamlikely,1,1,,phone_rule,phoneblock-eu
++442922541009,PhoneBlock Europe Blocked,block,3,+442922541009,spamlikely,1,1,,phone_rule,phoneblock-eu
++4940756747131,PhoneBlock Europe Blocked,block,3,+4940756747131,spamlikely,1,1,,phone_rule,phoneblock-eu

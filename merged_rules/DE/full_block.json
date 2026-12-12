@@ -50139,5 +50139,57 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "00d5bc4aa501dba0ac26172c9e351e43",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4930318746008",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "c724b516b30485aa88b6ada09984a160",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4969200940050",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "b57e930106602be5c8339fa46b9ab6c3",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4968518649864",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "d872959ac4c3cec64c281dbe9edf6dff",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4940756747131",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
   }
 ]

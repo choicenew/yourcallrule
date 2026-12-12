@@ -3809,6 +3809,32 @@
     "subscriptionId": "nl-spam-blocklist"
   },
   {
+    "id": "a94d2fbe56a1e6d33ae1c9db28dbbb70",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "3177480419",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "nl-spam-blocklist"
+  },
+  {
+    "id": "3393bf93095432a4fe01a51097965a02",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "3145907828",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "nl-spam-blocklist"
+  },
+  {
     "id": "8ac1c35bf7e4ce5149d9cd5ada0e7837",
     "name": "Spam Call",
     "ruleType": "phone_rule",
