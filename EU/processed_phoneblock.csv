@@ -6228,3 +6228,8 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +491630371802,PhoneBlock Europe Blocked,block,3,+491630371802,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4921130194303,PhoneBlock Europe Blocked,block,3,+4921130194303,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4930330755611,PhoneBlock Europe Blocked,block,3,+4930330755611,spamlikely,1,1,,phone_rule,phoneblock-eu
++4989896794552,PhoneBlock Europe Blocked,block,3,+4989896794552,spamlikely,1,1,,phone_rule,phoneblock-eu
++4921666846063,PhoneBlock Europe Blocked,block,3,+4921666846063,spamlikely,1,1,,phone_rule,phoneblock-eu
++4930863287020,PhoneBlock Europe Blocked,block,3,+4930863287020,spamlikely,1,1,,phone_rule,phoneblock-eu
++4930330748528,PhoneBlock Europe Blocked,block,3,+4930330748528,spamlikely,1,1,,phone_rule,phoneblock-eu
++4921666846061,PhoneBlock Europe Blocked,block,3,+4921666846061,spamlikely,1,1,,phone_rule,phoneblock-eu

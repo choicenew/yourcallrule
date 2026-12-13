@@ -189740,6 +189740,17 @@
       "votno": 0
     },
     {
+      "id": 22823,
+      "numero": "595987820811",
+      "tipo": "Estafa",
+      "screenshot": "/media/denuncias/595987820811_202612131757_WhatsApp_Image_2026-12-13_at_17.56.35.jpeg",
+      "desc": "Estafa venta de productos",
+      "check": false,
+      "added": "2026-12-13T17:57:16.565108-03:00",
+      "votsi": 0,
+      "votno": 0
+    },
+    {
       "id": 17972,
       "numero": "595972531799",
       "tipo": "Estafa",
@@ -428651,6 +428662,17 @@
       "votno": 0
     },
     {
+      "id": 22823,
+      "numero": "595987820811",
+      "tipo": "Estafa",
+      "screenshot": "/media/denuncias/595987820811_202612131757_WhatsApp_Image_2026-12-13_at_17.56.35.jpeg",
+      "desc": "Estafa venta de productos",
+      "check": false,
+      "added": "2026-12-13T17:57:16.565108-03:00",
+      "votsi": 0,
+      "votno": 0
+    },
+    {
       "id": 17972,
       "numero": "595972531799",
       "tipo": "Estafa",
@@ -667558,6 +667580,17 @@
       "desc": "Llama por WhatsApp. Solicitando dinero.",
       "check": false,
       "added": "2023-02-16T09:22:39.970294-03:00",
+      "votsi": 0,
+      "votno": 0
+    },
+    {
+      "id": 22823,
+      "numero": "595987820811",
+      "tipo": "Estafa",
+      "screenshot": "/media/denuncias/595987820811_202612131757_WhatsApp_Image_2026-12-13_at_17.56.35.jpeg",
+      "desc": "Estafa venta de productos",
+      "check": false,
+      "added": "2026-12-13T17:57:16.565108-03:00",
       "votsi": 0,
       "votno": 0
     },

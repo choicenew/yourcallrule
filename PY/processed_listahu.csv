@@ -14926,3 +14926,4 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +595987292201,Spam Call,block,3,+595987292201,spamlikely,1,1,,phone_rule,listahu-py
 +595982393082,Spam Call,block,3,+595982393082,spamlikely,1,1,,phone_rule,listahu-py
 +595991522421,Spam Call,block,3,+595991522421,spamlikely,1,1,,phone_rule,listahu-py
++595987820811,Spam Call,block,3,+595987820811,spamlikely,1,1,,phone_rule,listahu-py

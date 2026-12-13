@@ -546,6 +546,19 @@
     "subscriptionId": "il-spam-blocklist"
   },
   {
+    "id": "ee8855534d73db05837cad0166f81d4f",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+972543063882",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "il-spam-blocklist"
+  },
+  {
     "id": "a808ca8d07667504e46b539fa36da915",
     "name": "Spam Call",
     "ruleType": "phone_rule",
