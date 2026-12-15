@@ -6240,6 +6240,19 @@
     "subscriptionId": "global-spam-blocklist"
   },
   {
+    "id": "2f0ad4bc5362ee3a9bd8081e94fce2e0",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "03573026549704",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "global-spam-blocklist"
+  },
+  {
     "id": "3065a0ee0a7cf22ad6d03d4f30bd32db",
     "name": "Spam Call",
     "ruleType": "phone_rule",

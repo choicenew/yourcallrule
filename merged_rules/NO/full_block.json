@@ -39,6 +39,19 @@
     "subscriptionId": "no-spam-blocklist"
   },
   {
+    "id": "ecd7d99957a74c41cadd9a8ecc63fe1a",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4737090000",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "no-spam-blocklist"
+  },
+  {
     "id": "22bd082556e8879cbc50baa092de0789",
     "name": "Spam Call",
     "ruleType": "phone_rule",

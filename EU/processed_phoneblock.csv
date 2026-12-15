@@ -6233,3 +6233,14 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +4930863287020,PhoneBlock Europe Blocked,block,3,+4930863287020,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4930330748528,PhoneBlock Europe Blocked,block,3,+4930330748528,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4921666846061,PhoneBlock Europe Blocked,block,3,+4921666846061,spamlikely,1,1,,phone_rule,phoneblock-eu
++4930318746028,PhoneBlock Europe Blocked,block,3,+4930318746028,spamlikely,1,1,,phone_rule,phoneblock-eu
++4915510094147,PhoneBlock Europe Blocked,block,3,+4915510094147,spamlikely,1,1,,phone_rule,phoneblock-eu
++4991188186982,PhoneBlock Europe Blocked,block,3,+4991188186982,spamlikely,1,1,,phone_rule,phoneblock-eu
++4930318746033,PhoneBlock Europe Blocked,block,3,+4930318746033,spamlikely,1,1,,phone_rule,phoneblock-eu
++4991188186979,PhoneBlock Europe Blocked,block,3,+4991188186979,spamlikely,1,1,,phone_rule,phoneblock-eu
++4991188186983,PhoneBlock Europe Blocked,block,3,+4991188186983,spamlikely,1,1,,phone_rule,phoneblock-eu
++498003300450,PhoneBlock Europe Blocked,block,3,+498003300450,spamlikely,1,1,,phone_rule,phoneblock-eu
++4991188186980,PhoneBlock Europe Blocked,block,3,+4991188186980,spamlikely,1,1,,phone_rule,phoneblock-eu
++493033075600,PhoneBlock Europe Blocked,block,3,+493033075600,spamlikely,1,1,,phone_rule,phoneblock-eu
++491788423471,PhoneBlock Europe Blocked,block,3,+491788423471,spamlikely,1,1,,phone_rule,phoneblock-eu
++4969200940049,PhoneBlock Europe Blocked,block,3,+4969200940049,spamlikely,1,1,,phone_rule,phoneblock-eu

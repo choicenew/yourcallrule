@@ -1196,6 +1196,19 @@
     "subscriptionId": "gr-spam-blocklist"
   },
   {
+    "id": "e485128f8caa61489274cadcc19d01e2",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "3009214412",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "gr-spam-blocklist"
+  },
+  {
     "id": "f15cabf81dd390d5fb782aa1b3266e33",
     "name": "Spam Call",
     "ruleType": "phone_rule",

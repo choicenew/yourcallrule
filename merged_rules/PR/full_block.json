@@ -234,10 +234,10 @@
     "subscriptionId": "pr-spam-blocklist"
   },
   {
-    "id": "5bc2ce9008ca01438f9831b670b7714e",
+    "id": "0d4f6dd0b0fce46e67d2bbf9e32feb89",
     "name": "Telemarketing",
     "ruleType": "phone_rule",
-    "phoneNumber": "+17873794262",
+    "phoneNumber": "+17879886565",
     "labelId": "telemarketing",
     "priority": 3,
     "action": "block",

@@ -1075,3 +1075,6 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 3246904924,Spam Call,block,3,3246904924,spamlikely,1,1,,phone_rule,opencallshield-co
 +573165596264,Spam Call,block,3,+573165596264,spamlikely,1,1,,phone_rule,opencallshield-co
 38974091349,Spam Call,block,3,38974091349,spamlikely,1,1,,phone_rule,opencallshield-co
+311095812585,Spam Call,block,3,311095812585,spamlikely,1,1,,phone_rule,opencallshield-co
+03573026549704,Spam Call,block,3,03573026549704,spamlikely,1,1,,phone_rule,opencallshield-co
+3009214412,Spam Call,block,3,3009214412,spamlikely,1,1,,phone_rule,opencallshield-co
