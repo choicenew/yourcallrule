@@ -117,6 +117,19 @@
     "subscriptionId": "cn-spam-blocklist"
   },
   {
+    "id": "0143380e991a20ca7325f644485c925f",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+8618038138798",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "cn-spam-blocklist"
+  },
+  {
     "id": "fbbf014c4ffba3232c395a644894c9f5",
     "name": "Spam Call",
     "ruleType": "phone_rule",

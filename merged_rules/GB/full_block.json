@@ -4145,5 +4145,18 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "gb-spam-blocklist"
+  },
+  {
+    "id": "740781c92b19e3d68b3d09abfb1b23ee",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+442922541007",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "gb-spam-blocklist"
   }
 ]

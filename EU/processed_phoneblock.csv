@@ -6244,3 +6244,15 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +493033075600,PhoneBlock Europe Blocked,block,3,+493033075600,spamlikely,1,1,,phone_rule,phoneblock-eu
 +491788423471,PhoneBlock Europe Blocked,block,3,+491788423471,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4969200940049,PhoneBlock Europe Blocked,block,3,+4969200940049,spamlikely,1,1,,phone_rule,phoneblock-eu
++4921195589762,PhoneBlock Europe Blocked,block,3,+4921195589762,spamlikely,1,1,,phone_rule,phoneblock-eu
++4991188186984,PhoneBlock Europe Blocked,block,3,+4991188186984,spamlikely,1,1,,phone_rule,phoneblock-eu
++4991188186985,PhoneBlock Europe Blocked,block,3,+4991188186985,spamlikely,1,1,,phone_rule,phoneblock-eu
++493033075603,PhoneBlock Europe Blocked,block,3,+493033075603,spamlikely,1,1,,phone_rule,phoneblock-eu
++493033074978,PhoneBlock Europe Blocked,block,3,+493033074978,spamlikely,1,1,,phone_rule,phoneblock-eu
++4991188186978,PhoneBlock Europe Blocked,block,3,+4991188186978,spamlikely,1,1,,phone_rule,phoneblock-eu
++4969200940047,PhoneBlock Europe Blocked,block,3,+4969200940047,spamlikely,1,1,,phone_rule,phoneblock-eu
++4969200940048,PhoneBlock Europe Blocked,block,3,+4969200940048,spamlikely,1,1,,phone_rule,phoneblock-eu
++4930330750200,PhoneBlock Europe Blocked,block,3,+4930330750200,spamlikely,1,1,,phone_rule,phoneblock-eu
++442922541007,PhoneBlock Europe Blocked,block,3,+442922541007,spamlikely,1,1,,phone_rule,phoneblock-eu
++4915792511749,PhoneBlock Europe Blocked,block,3,+4915792511749,spamlikely,1,1,,phone_rule,phoneblock-eu
++494085598693,PhoneBlock Europe Blocked,block,3,+494085598693,spamlikely,1,1,,phone_rule,phoneblock-eu
