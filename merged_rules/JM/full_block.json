@@ -1,18 +1,5 @@
 [
   {
-    "id": "98399d5d846892f096c87365ffc50cea",
-    "name": "Telemarketing",
-    "ruleType": "phone_rule",
-    "phoneNumber": "+18765560093",
-    "labelId": "telemarketing",
-    "priority": 3,
-    "action": "block",
-    "isEnabled": 1,
-    "count": 2,
-    "avatar": "",
-    "subscriptionId": "jm-spam-blocklist"
-  },
-  {
     "id": "5e5af7393bda26be09cb77e9b658acc2",
     "name": "Robocall",
     "ruleType": "phone_rule",
@@ -56,6 +43,19 @@
     "name": "Telemarketing",
     "ruleType": "phone_rule",
     "phoneNumber": "+18762470790",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "jm-spam-blocklist"
+  },
+  {
+    "id": "98399d5d846892f096c87365ffc50cea",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+18765560093",
     "labelId": "telemarketing",
     "priority": 3,
     "action": "block",
