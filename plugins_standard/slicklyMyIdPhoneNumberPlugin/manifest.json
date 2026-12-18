@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "slicklyMyIdPhoneNumberPlugin",
+  "name": "Slick.ly MY/ID (Regex)",
+  "version": "6.2.1",
+  "description": "Queries Slick.ly (MY/ID) for phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "MY",
+  "supportedCountries": [
+    "MY",
+    "ID"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "b99a7c787e4f7a823a359ffeb64c648102ef535123442e16b5130f415877e9a0",
+  "originalFile": "slicklyMYID.js",
+  "isEnabled": true
+}

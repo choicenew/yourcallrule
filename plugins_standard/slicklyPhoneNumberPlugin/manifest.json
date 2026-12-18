@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "slicklyPhoneNumberPlugin",
+  "name": "Slick.ly Global (Regex)",
+  "version": "6.2.1",
+  "description": "Queries Slick.ly for phone number information using Regex (Global).",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "GLOBAL",
+  "supportedCountries": [
+    "GLOBAL"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "effad8ed353d0c465c5b3bc06ec77af3b1608322dcc8a487d1c0d27e8baca979",
+  "originalFile": "slicklyEN.js",
+  "isEnabled": true
+}

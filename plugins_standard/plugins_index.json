@@ -1,0 +1,1086 @@
+{
+  "schema_version": "1.0.0",
+  "last_updated": "2026-12-17T01:21:51.899Z",
+  "total_plugins": 40,
+  "plugins": [
+    {
+      "schemaVersion": "1.0.0",
+      "id": "baiduPhoneNumberPlugin",
+      "name": "Baidu Phone Lookup (Regex)",
+      "version": "6.1.3",
+      "description": "Queries Baidu for phone number information using Regex parsing. Intelligently selects the best name.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "CN",
+      "supportedCountries": [
+        "CN"
+      ],
+      "strategy": "render",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "ba501e5bcf96516bcbf939b0a53c478e6a430da9858eabab60fd70c37b4bf227",
+      "originalFile": "bd action copy.js",
+      "isEnabled": true,
+      "manifestPath": "baiduPhoneNumberPlugin/manifest.json",
+      "entryPath": "baiduPhoneNumberPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "baiduPhoneNumberPlugin_bd_action",
+      "name": "Baidu Phone Lookup (Regex)",
+      "version": "6.1.3",
+      "description": "Queries Baidu for phone number information using Regex parsing. Intelligently selects the best name.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "CN",
+      "supportedCountries": [
+        "CN"
+      ],
+      "strategy": "render",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "02fbdcb657217d8fd4419d49dc9d7e306790a2a203ae3a996736bf643dd30190",
+      "originalFile": "bd action.js",
+      "isEnabled": true,
+      "manifestPath": "baiduPhoneNumberPlugin_bd_action/manifest.json",
+      "entryPath": "baiduPhoneNumberPlugin_bd_action/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "baiduPhoneNumberPlugin_bd",
+      "name": "Baidu Phone Lookup (Regex)",
+      "version": "6.1.2",
+      "description": "Queries Baidu for phone number information using Regex parsing. Intelligently selects the best name.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "CN",
+      "supportedCountries": [
+        "CN"
+      ],
+      "strategy": "render",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "5fd7d7dbb7440e712702f8b7d493ba347da109a5c871be9f5da1c3c3de2a125b",
+      "originalFile": "bd.js",
+      "isEnabled": true,
+      "manifestPath": "baiduPhoneNumberPlugin_bd/manifest.json",
+      "entryPath": "baiduPhoneNumberPlugin_bd/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "callfilterPlugin",
+      "name": "Call Filter (Regex)",
+      "version": "6.1.6",
+      "description": "Queries callfilter.app for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "GLOBAL",
+      "supportedCountries": [
+        "GLOBAL"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "f9e2f4b60bb7a65462267f99f1ef3e0520dc40bebc6c51ce496301cde9e3c1d0",
+      "originalFile": "callfilter.js",
+      "isEnabled": true,
+      "manifestPath": "callfilterPlugin/manifest.json",
+      "entryPath": "callfilterPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "cleverdialerPlugin",
+      "name": "Cleverdialer (Regex)",
+      "version": "6.1.2",
+      "description": "Queries cleverdialer.com for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "GLOBAL",
+      "supportedCountries": [
+        "GLOBAL"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "8cc3988709e0bf0cc8eb49ebba9b59cf9105b127eee8e2bd74b5c83a7ca13d56",
+      "originalFile": "cleverdialer copy.js",
+      "isEnabled": true,
+      "manifestPath": "cleverdialerPlugin/manifest.json",
+      "entryPath": "cleverdialerPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "cleverdialerPlugin_cleverdialer",
+      "name": "Cleverdialer (Regex)",
+      "version": "6.2.1",
+      "description": "Queries cleverdialer.com for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "GLOBAL",
+      "supportedCountries": [
+        "GLOBAL"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "7d939c9ecb85f4c136ea9a3673b29323d927a1480cec0d4128757e704b4f9787",
+      "originalFile": "cleverdialer.js",
+      "isEnabled": true,
+      "manifestPath": "cleverdialerPlugin_cleverdialer/manifest.json",
+      "entryPath": "cleverdialerPlugin_cleverdialer/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "cleverdialerPlugin_cleverdialerat",
+      "name": "Cleverdialer AT (Regex)",
+      "version": "6.2.1",
+      "description": "Queries cleverdialer.at for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "AT",
+      "supportedCountries": [
+        "AT"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "dc91de1b9b10cd5d6160804665c8af7945af8647ed790e359e4a8bc1dfc4de3c",
+      "originalFile": "cleverdialerat.js",
+      "isEnabled": true,
+      "manifestPath": "cleverdialerPlugin_cleverdialerat/manifest.json",
+      "entryPath": "cleverdialerPlugin_cleverdialerat/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "cleverdialerdePlugin",
+      "name": "Cleverdialer DE (Regex)",
+      "version": "6.2.1",
+      "description": "Queries cleverdialer.de for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "DE",
+      "supportedCountries": [
+        "DE"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "a1fba82a122129ba56ec94cca5c5befdd2f30cf545511d282da0b0ccf3589604",
+      "originalFile": "cleverdialerde.js",
+      "isEnabled": true,
+      "manifestPath": "cleverdialerdePlugin/manifest.json",
+      "entryPath": "cleverdialerdePlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "cleverdialeresPlugin",
+      "name": "Cleverdialer ES (Regex)",
+      "version": "6.2.1",
+      "description": "Queries cleverdialer.es for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "ES",
+      "supportedCountries": [
+        "ES"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "954323b25995d57aeec65ee3f6d5ad941ced79964b32b96b089fdb3232fce397",
+      "originalFile": "cleverdialeres.js",
+      "isEnabled": true,
+      "manifestPath": "cleverdialeresPlugin/manifest.json",
+      "entryPath": "cleverdialeresPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "cleverdialerukPlugin",
+      "name": "Cleverdialer UK (Regex)",
+      "version": "6.2.1",
+      "description": "Queries cleverdialer.co.uk for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "UK",
+      "supportedCountries": [
+        "UK"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "787aca32a6f7c8401f32ad1b919bfbef644745da1ad5a4d1aa4edba43c29bdff",
+      "originalFile": "cleverdialeruk.js",
+      "isEnabled": true,
+      "manifestPath": "cleverdialerukPlugin/manifest.json",
+      "entryPath": "cleverdialerukPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "doisjerepondrePlugin",
+      "name": "Doisjerepondre.fr (Regex)",
+      "version": "6.1.1",
+      "description": "Queries doisjerepondre.fr for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "FR",
+      "supportedCountries": [
+        "FR"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "177ba3f75b8e403ae4fe18c9d8e874f5de3456b6752b4e1084071873a9796f8e",
+      "originalFile": "doisjerepondre.js",
+      "isEnabled": true,
+      "manifestPath": "doisjerepondrePlugin/manifest.json",
+      "entryPath": "doisjerepondrePlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "telnaviPlugin",
+      "name": "Telnavi (jpnumber) (Regex)",
+      "version": "6.1.1",
+      "description": "Queries jpnumber.com for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "JP",
+      "supportedCountries": [
+        "JP"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "d5a231ef724f0734c4369c1b538f7895a503165eef09c7814120e3a96f5ec238",
+      "originalFile": "jpnumber.js",
+      "isEnabled": true,
+      "manifestPath": "telnaviPlugin/manifest.json",
+      "entryPath": "telnaviPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "listaspamPlugin",
+      "name": "ListaspamES",
+      "version": "6.0.1",
+      "description": "Queries listaspam.com for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "ES",
+      "supportedCountries": [
+        "ES"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "32a9deccd5601d30713bc7f9c6774ef8f247429ee2602e7d1b3b4e1856978ce3",
+      "originalFile": "listaspam.js",
+      "isEnabled": true,
+      "manifestPath": "listaspamPlugin/manifest.json",
+      "entryPath": "listaspamPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "meiwakucheckPlugin",
+      "name": "Meiwaku Check",
+      "version": "6.0.1",
+      "description": "Queries meiwakucheck.com for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "JP",
+      "supportedCountries": [
+        "JP"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "140b9689d5d318e966f7c9c9c83f81a678b1227a4c85d0bace44b17c699e8c47",
+      "originalFile": "meiwakucheck.js",
+      "isEnabled": true,
+      "manifestPath": "meiwakucheckPlugin/manifest.json",
+      "entryPath": "meiwakucheckPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "odebractelefonPlugin",
+      "name": "Odebrac Telefon",
+      "version": "6.0.1",
+      "description": "Queries odebractelefon.pl for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "PL",
+      "supportedCountries": [
+        "PL"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "8916204bcee9b3acf6ae85efa35cc9215faa3050b2396660be3c7fd8444247b6",
+      "originalFile": "odebractelefon.js",
+      "isEnabled": true,
+      "manifestPath": "odebractelefonPlugin/manifest.json",
+      "entryPath": "odebractelefonPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "shouldianswerPlugin",
+      "name": "Should I Answer (Regex)",
+      "version": "1.3.1",
+      "description": "Queries shouldianswer.com for phone number information using direct fetch and regex parsing.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "GLOBAL",
+      "supportedCountries": [
+        "GLOBAL"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "a2845611f23b0fdd4b2be38f89175f23faf9b81f1d339ed3fa5d02028fed7dec",
+      "originalFile": "shouldianswer.js",
+      "isEnabled": true,
+      "manifestPath": "shouldianswerPlugin/manifest.json",
+      "entryPath": "shouldianswerPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "slicklyCnPhoneNumberPlugin",
+      "name": "Slick.ly CN Phone Lookup (Regex)",
+      "version": "6.0.1",
+      "description": "Queries Slick.ly for CN phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "CN",
+      "supportedCountries": [
+        "CN"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "2fcfd6ac43b5c098b3ca563cb1078129d9e3ff4b36fda6b515a49dd496bead5e",
+      "originalFile": "slickly CN.js",
+      "isEnabled": true,
+      "manifestPath": "slicklyCnPhoneNumberPlugin/manifest.json",
+      "entryPath": "slicklyCnPhoneNumberPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "slicklyDePhoneNumberPlugin",
+      "name": "Slick.ly DE (Regex)",
+      "version": "6.2.1",
+      "description": "Queries Slick.ly (DE) for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "DE",
+      "supportedCountries": [
+        "DE"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "0547b4d796d153513956633a00f289f5b6dea1e2ddd81f53653f057d76b37c16",
+      "originalFile": "slicklyDE.js",
+      "isEnabled": true,
+      "manifestPath": "slicklyDePhoneNumberPlugin/manifest.json",
+      "entryPath": "slicklyDePhoneNumberPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "slicklyPhoneNumberPlugin",
+      "name": "Slick.ly Global (Regex)",
+      "version": "6.2.1",
+      "description": "Queries Slick.ly for phone number information using Regex (Global).",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "GLOBAL",
+      "supportedCountries": [
+        "GLOBAL"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "effad8ed353d0c465c5b3bc06ec77af3b1608322dcc8a487d1c0d27e8baca979",
+      "originalFile": "slicklyEN.js",
+      "isEnabled": true,
+      "manifestPath": "slicklyPhoneNumberPlugin/manifest.json",
+      "entryPath": "slicklyPhoneNumberPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "slicklyEsPhoneNumberPlugin",
+      "name": "Slick.ly ES (Regex)",
+      "version": "6.2.1",
+      "description": "Queries Slick.ly (ES/LATAM) for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "ES",
+      "supportedCountries": [
+        "ES"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "13b7013e41c5a08747d09ad36da389d3195d954d7f112ba01f81ab198646e502",
+      "originalFile": "slicklyES.js",
+      "isEnabled": true,
+      "manifestPath": "slicklyEsPhoneNumberPlugin/manifest.json",
+      "entryPath": "slicklyEsPhoneNumberPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "slicklyFrPhoneNumberPlugin",
+      "name": "Slick.ly FR (Regex)",
+      "version": "6.2.1",
+      "description": "Queries Slick.ly (FR) for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "FR",
+      "supportedCountries": [
+        "FR"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "ce9bfa0c50e0cd6ed2c894a178b866dd62ab381b4379d1c54282f4387e8f700e",
+      "originalFile": "slicklyFR.js",
+      "isEnabled": true,
+      "manifestPath": "slicklyFrPhoneNumberPlugin/manifest.json",
+      "entryPath": "slicklyFrPhoneNumberPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "slicklyTwHkPhoneNumberPlugin",
+      "name": "Slick.ly TW/HK/MO Phone Lookup (Regex)",
+      "version": "6.2.1",
+      "description": "Queries Slick.ly for TW/HK/MO phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "TW",
+      "supportedCountries": [
+        "TW",
+        "HK",
+        "MO"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "b056d1a0025a733c7ffca94cf12964765527aaf0d1ae588f4a6941607b79de2b",
+      "originalFile": "slicklyHK TW MO.js",
+      "isEnabled": true,
+      "manifestPath": "slicklyTwHkPhoneNumberPlugin/manifest.json",
+      "entryPath": "slicklyTwHkPhoneNumberPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "slicklyJpPhoneNumberPlugin",
+      "name": "Slick.ly JP (Regex)",
+      "version": "6.2.1",
+      "description": "Queries Slick.ly (JP) for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "JP",
+      "supportedCountries": [
+        "JP"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "5ac9e86204b9c666fa93f7358411e3ab34f55d7c67c6fff8702ca557c6cc66b1",
+      "originalFile": "slicklyJP.js",
+      "isEnabled": true,
+      "manifestPath": "slicklyJpPhoneNumberPlugin/manifest.json",
+      "entryPath": "slicklyJpPhoneNumberPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "slicklyMyIdPhoneNumberPlugin",
+      "name": "Slick.ly MY/ID (Regex)",
+      "version": "6.2.1",
+      "description": "Queries Slick.ly (MY/ID) for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "MY",
+      "supportedCountries": [
+        "MY",
+        "ID"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "b99a7c787e4f7a823a359ffeb64c648102ef535123442e16b5130f415877e9a0",
+      "originalFile": "slicklyMYID.js",
+      "isEnabled": true,
+      "manifestPath": "slicklyMyIdPhoneNumberPlugin/manifest.json",
+      "entryPath": "slicklyMyIdPhoneNumberPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "slicklyRuPhoneNumberPlugin",
+      "name": "Slick.ly RU (Regex)",
+      "version": "6.2.1",
+      "description": "Queries Slick.ly (RU) for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "RU",
+      "supportedCountries": [
+        "RU"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "4868dd9a3fb69d62c132b26bd7968ba8d586cd4c43d191872ff868dcd84ca51c",
+      "originalFile": "slicklyRU.js",
+      "isEnabled": true,
+      "manifestPath": "slicklyRuPhoneNumberPlugin/manifest.json",
+      "entryPath": "slicklyRuPhoneNumberPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "sogouPhoneNumberPlugin",
+      "name": "Sogou (Dio/Regex)",
+      "version": "2.0.1",
+      "description": "Queries sogou.com using Dio and Regex parsing.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "CN",
+      "supportedCountries": [
+        "CN"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "2655cfc4a549ee3e19bbd37467dd864c81ed13c652772cdc403f4c9a35b07523",
+      "originalFile": "sogou action.js",
+      "isEnabled": true,
+      "manifestPath": "sogouPhoneNumberPlugin/manifest.json",
+      "entryPath": "sogouPhoneNumberPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "sooPhoneNumberPlugin",
+      "name": "Soo (Dio/Regex)",
+      "version": "6.2.1",
+      "description": "Queries so.com using Dio and Regex parsing with standard structure.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "CN",
+      "supportedCountries": [
+        "CN"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "9912326bb37be9d35b143e2168fd08b91a894e00e2a56c96282e5001760402b6",
+      "originalFile": "soo action.js",
+      "isEnabled": true,
+      "manifestPath": "sooPhoneNumberPlugin/manifest.json",
+      "entryPath": "sooPhoneNumberPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "sooPhoneNumberPlugin_soo",
+      "name": "Soo (Dio/Regex)",
+      "version": "6.2.1",
+      "description": "Queries so.com using Dio and Regex parsing with standard structure.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "CN",
+      "supportedCountries": [
+        "CN"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "b7be717bd3b02d883317454323fe1c4a84e894cabbd8bf3286156c7c366f520d",
+      "originalFile": "soo.js",
+      "isEnabled": true,
+      "manifestPath": "sooPhoneNumberPlugin_soo/manifest.json",
+      "entryPath": "sooPhoneNumberPlugin_soo/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "tellowsPlugin",
+      "name": "Tellows",
+      "version": "5.6.0",
+      "description": "Queries tellows.com for phone number information using direct fetch and regex parsing.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "GLOBAL",
+      "supportedCountries": [
+        "GLOBAL"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "1970d478cb538b978f87bd47aad2693eb31cbbb470f7eb6eb7864284dda5eb22",
+      "originalFile": "tellows.js",
+      "isEnabled": true,
+      "manifestPath": "tellowsPlugin/manifest.json",
+      "entryPath": "tellowsPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "tellowsPlugin_tellows_api",
+      "name": "Tellows API Lookup",
+      "version": "1.2.0",
+      "description": "Queries Tellows API using Native RequestChannel (XML).",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "GLOBAL",
+      "supportedCountries": [
+        "GLOBAL"
+      ],
+      "strategy": "api",
+      "channels": [
+        "RequestChannel",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": true,
+      "checksumSha256": "76506ac493d8a82d41baff5f9080bee9675ad842573cab31ea57b5a2d87014fd",
+      "originalFile": "tellows_api.js",
+      "isEnabled": true,
+      "manifestPath": "tellowsPlugin_tellows_api/manifest.json",
+      "entryPath": "tellowsPlugin_tellows_api/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "tellowsarPlugin",
+      "name": "TellowsAR",
+      "version": "5.6.0",
+      "description": "Queries sa.tellows.net for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "AR",
+      "supportedCountries": [
+        "AR"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "61c582ee90a41ac9455ab72f2760b887c891b36369383965ccd6817e059ccb47",
+      "originalFile": "tellowsar.js",
+      "isEnabled": true,
+      "manifestPath": "tellowsarPlugin/manifest.json",
+      "entryPath": "tellowsarPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "tellowshkPlugin",
+      "name": "TellowsHK",
+      "version": "5.6.0",
+      "description": "Queries hk.tellows.asia for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "HK",
+      "supportedCountries": [
+        "HK"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "f03821e0d85c5f89812c69af217e40206ba5d0301b10ab23605e157f6436c463",
+      "originalFile": "tellowshk.js",
+      "isEnabled": true,
+      "manifestPath": "tellowshkPlugin/manifest.json",
+      "entryPath": "tellowshkPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "tellowsjpPlugin",
+      "name": "TellowsJP",
+      "version": "5.6.0",
+      "description": "Queries www.tellows.jp for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "JP",
+      "supportedCountries": [
+        "JP"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "6df6e55bb4a11d3dc91e6d166de922bae4a4b92f46ad0c39ace2fec6132abe7b",
+      "originalFile": "tellowsjp.js",
+      "isEnabled": true,
+      "manifestPath": "tellowsjpPlugin/manifest.json",
+      "entryPath": "tellowsjpPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "tellowstwPlugin",
+      "name": "TellowsTW",
+      "version": "5.6.0",
+      "description": "Queries www.tellows.tw for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "TW",
+      "supportedCountries": [
+        "TW"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "4f5e0a56c7934223298501b5d78ad13f8727972c2663d0809d117aa8b1dc1749",
+      "originalFile": "tellowstw.js",
+      "isEnabled": true,
+      "manifestPath": "tellowstwPlugin/manifest.json",
+      "entryPath": "tellowstwPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "jpnumberPlugin",
+      "name": "JPNumber Lookup (Regex)",
+      "version": "1.1.1",
+      "description": "Queries jpnumber.com for phone number information using direct fetch and regex parsing.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "JP",
+      "supportedCountries": [
+        "JP"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "6d6edfbfb1727458a91f9c5013adf9fe14b66819f42c494d1eb518bcda22b5fe",
+      "originalFile": "telnavi.js",
+      "isEnabled": true,
+      "manifestPath": "jpnumberPlugin/manifest.json",
+      "entryPath": "jpnumberPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "telnaviPlugin_telnavi_new",
+      "name": "Telnavi (Regex)",
+      "version": "6.1.1",
+      "description": "Queries telnavi.jp for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "JP",
+      "supportedCountries": [
+        "JP"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "e8b5b6c7699c2cade94fb488ec71cd87ffe3d1ea6b27a226e9371eddd2c2694e",
+      "originalFile": "telnavi_new.js",
+      "isEnabled": true,
+      "manifestPath": "telnaviPlugin_telnavi_new/manifest.json",
+      "entryPath": "telnaviPlugin_telnavi_new/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "truecallerApi",
+      "name": "Truecaller (API)",
+      "version": "1.2.1",
+      "description": "Truecaller API Lookup via Native RequestChannel",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "GLOBAL",
+      "supportedCountries": [
+        "GLOBAL"
+      ],
+      "strategy": "api",
+      "channels": [
+        "RequestChannel",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": true,
+      "checksumSha256": "ea7e297cdab61cfbb3936d20327900f2e5902fcefb2dda4af2ce521193977510",
+      "originalFile": "truecaller_api.js",
+      "isEnabled": true,
+      "manifestPath": "truecallerApi/manifest.json",
+      "entryPath": "truecallerApi/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "unknownphonePhoneNumberPlugin",
+      "name": "UnknownPhone Phone Lookup (Regex)",
+      "version": "1.1.1",
+      "description": "Queries unknownphone.com for phone number information using direct fetch and regex parsing.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "GLOBAL",
+      "supportedCountries": [
+        "GLOBAL"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "d6a948c9b6a30ab72d8addbb3c7af0606843760275f755c6b748c348889a78e9",
+      "originalFile": "unknown phone.js",
+      "isEnabled": true,
+      "manifestPath": "unknownphonePhoneNumberPlugin/manifest.json",
+      "entryPath": "unknownphonePhoneNumberPlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "unknownPhonePlugin",
+      "name": "UnknownPhone API Lookup",
+      "version": "1.2.2",
+      "description": "Queries UnknownPhone API using Native RequestChannel.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "GLOBAL",
+      "supportedCountries": [
+        "GLOBAL"
+      ],
+      "strategy": "api",
+      "channels": [
+        "RequestChannel",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": true,
+      "checksumSha256": "c3d1b5631a205c11bf67f0c0038a8edb5c504077c7f6ea834a36a626883eafc3",
+      "originalFile": "unknownphone_api.js",
+      "isEnabled": true,
+      "manifestPath": "unknownPhonePlugin/manifest.json",
+      "entryPath": "unknownPhonePlugin/source.js"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "id": "usphonebookPhoneNumberPlugin",
+      "name": "USPhonebook Phone Lookup (Regex)",
+      "version": "6.0.1",
+      "description": "Queries usphonebook.com for phone number information using Regex.",
+      "protocol": "phone_lookup_js",
+      "contentType": "phone_lookup",
+      "entry": "source.js",
+      "countryCode": "US",
+      "supportedCountries": [
+        "US"
+      ],
+      "strategy": "direct",
+      "channels": [
+        "httpFetch",
+        "PluginResultChannel",
+        "TestPageChannel",
+        "Log"
+      ],
+      "requiresApiKey": false,
+      "checksumSha256": "71d420a34bd7d776f63f63a41e83529dbcf3079cb9ae41d909c6c90f65cd8ed5",
+      "originalFile": "usphonebook.js",
+      "isEnabled": true,
+      "manifestPath": "usphonebookPhoneNumberPlugin/manifest.json",
+      "entryPath": "usphonebookPhoneNumberPlugin/source.js"
+    }
+  ]
+}

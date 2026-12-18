@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "tellowshkPlugin",
+  "name": "TellowsHK",
+  "version": "5.6.0",
+  "description": "Queries hk.tellows.asia for phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "HK",
+  "supportedCountries": [
+    "HK"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "f03821e0d85c5f89812c69af217e40206ba5d0301b10ab23605e157f6436c463",
+  "originalFile": "tellowshk.js",
+  "isEnabled": true
+}

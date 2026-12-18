@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "tellowsjpPlugin",
+  "name": "TellowsJP",
+  "version": "5.6.0",
+  "description": "Queries www.tellows.jp for phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "JP",
+  "supportedCountries": [
+    "JP"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "6df6e55bb4a11d3dc91e6d166de922bae4a4b92f46ad0c39ace2fec6132abe7b",
+  "originalFile": "tellowsjp.js",
+  "isEnabled": true
+}

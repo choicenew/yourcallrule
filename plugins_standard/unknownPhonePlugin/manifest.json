@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "unknownPhonePlugin",
+  "name": "UnknownPhone API Lookup",
+  "version": "1.2.2",
+  "description": "Queries UnknownPhone API using Native RequestChannel.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "GLOBAL",
+  "supportedCountries": [
+    "GLOBAL"
+  ],
+  "strategy": "api",
+  "channels": [
+    "RequestChannel",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": true,
+  "checksumSha256": "c3d1b5631a205c11bf67f0c0038a8edb5c504077c7f6ea834a36a626883eafc3",
+  "originalFile": "unknownphone_api.js",
+  "isEnabled": true
+}

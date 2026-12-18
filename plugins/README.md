@@ -18,6 +18,9 @@ The **YourCallYourRule** plugin system allows users to identify unknown numbers 
 
 For the latest plugin updates, template files, or to submit your own custom plugins, please visit the new repository above.
 
+> **Standardized Manifest + JS Format (`plugins_standard/`)**:  
+> All production phone-lookup JS plugins have been standardized into `<slug>/manifest.json` + `<slug>/source.js` packages under [`plugins_standard/`](../plugins_standard/plugins_index.json). See [`MANIFEST_SPEC.md`](../plugins_standard/MANIFEST_SPEC.md) for the schema specification.
+
 ---
 
 <a name="中文"></a>
@@ -33,6 +36,9 @@ For the latest plugin updates, template files, or to submit your own custom plug
 > (`git clone https://github.com/ngodeel/yourcallrule.git`)
 
 如需下载最新插件、获取插件开发模板或提交您自定义的插件，请访问上述新仓库。
+
+> **标准化清单与 JS 体系 (`plugins_standard/`)**：  
+> 全部有效电话查号 JS 插件已标准化为 [`plugins_standard/`](../plugins_standard/plugins_index.json) 目录下的 `<slug>/manifest.json` + `<slug>/source.js` 结构，详见规范文档 [`MANIFEST_SPEC.md`](../plugins_standard/MANIFEST_SPEC.md)。
 
 ---
 

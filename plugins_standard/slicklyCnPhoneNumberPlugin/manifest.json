@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "slicklyCnPhoneNumberPlugin",
+  "name": "Slick.ly CN Phone Lookup (Regex)",
+  "version": "6.0.1",
+  "description": "Queries Slick.ly for CN phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "CN",
+  "supportedCountries": [
+    "CN"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "2fcfd6ac43b5c098b3ca563cb1078129d9e3ff4b36fda6b515a49dd496bead5e",
+  "originalFile": "slickly CN.js",
+  "isEnabled": true
+}

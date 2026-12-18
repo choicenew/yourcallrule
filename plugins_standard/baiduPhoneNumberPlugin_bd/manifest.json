@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "baiduPhoneNumberPlugin_bd",
+  "name": "Baidu Phone Lookup (Regex)",
+  "version": "6.1.2",
+  "description": "Queries Baidu for phone number information using Regex parsing. Intelligently selects the best name.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "CN",
+  "supportedCountries": [
+    "CN"
+  ],
+  "strategy": "render",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "5fd7d7dbb7440e712702f8b7d493ba347da109a5c871be9f5da1c3c3de2a125b",
+  "originalFile": "bd.js",
+  "isEnabled": true
+}

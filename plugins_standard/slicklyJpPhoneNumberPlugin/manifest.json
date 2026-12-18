@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "slicklyJpPhoneNumberPlugin",
+  "name": "Slick.ly JP (Regex)",
+  "version": "6.2.1",
+  "description": "Queries Slick.ly (JP) for phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "JP",
+  "supportedCountries": [
+    "JP"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "5ac9e86204b9c666fa93f7358411e3ab34f55d7c67c6fff8702ca557c6cc66b1",
+  "originalFile": "slicklyJP.js",
+  "isEnabled": true
+}

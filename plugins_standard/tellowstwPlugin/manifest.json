@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "tellowstwPlugin",
+  "name": "TellowsTW",
+  "version": "5.6.0",
+  "description": "Queries www.tellows.tw for phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "TW",
+  "supportedCountries": [
+    "TW"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "4f5e0a56c7934223298501b5d78ad13f8727972c2663d0809d117aa8b1dc1749",
+  "originalFile": "tellowstw.js",
+  "isEnabled": true
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "telnaviPlugin",
+  "name": "Telnavi (jpnumber) (Regex)",
+  "version": "6.1.1",
+  "description": "Queries jpnumber.com for phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "JP",
+  "supportedCountries": [
+    "JP"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "d5a231ef724f0734c4369c1b538f7895a503165eef09c7814120e3a96f5ec238",
+  "originalFile": "jpnumber.js",
+  "isEnabled": true
+}

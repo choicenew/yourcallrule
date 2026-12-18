@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "unknownphonePhoneNumberPlugin",
+  "name": "UnknownPhone Phone Lookup (Regex)",
+  "version": "1.1.1",
+  "description": "Queries unknownphone.com for phone number information using direct fetch and regex parsing.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "GLOBAL",
+  "supportedCountries": [
+    "GLOBAL"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "d6a948c9b6a30ab72d8addbb3c7af0606843760275f755c6b748c348889a78e9",
+  "originalFile": "unknown phone.js",
+  "isEnabled": true
+}

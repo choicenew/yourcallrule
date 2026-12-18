@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "sooPhoneNumberPlugin_soo",
+  "name": "Soo (Dio/Regex)",
+  "version": "6.2.1",
+  "description": "Queries so.com using Dio and Regex parsing with standard structure.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "CN",
+  "supportedCountries": [
+    "CN"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "b7be717bd3b02d883317454323fe1c4a84e894cabbd8bf3286156c7c366f520d",
+  "originalFile": "soo.js",
+  "isEnabled": true
+}

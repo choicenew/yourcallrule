@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "tellowsarPlugin",
+  "name": "TellowsAR",
+  "version": "5.6.0",
+  "description": "Queries sa.tellows.net for phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "AR",
+  "supportedCountries": [
+    "AR"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "61c582ee90a41ac9455ab72f2760b887c891b36369383965ccd6817e059ccb47",
+  "originalFile": "tellowsar.js",
+  "isEnabled": true
+}

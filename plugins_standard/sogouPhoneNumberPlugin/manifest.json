@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "sogouPhoneNumberPlugin",
+  "name": "Sogou (Dio/Regex)",
+  "version": "2.0.1",
+  "description": "Queries sogou.com using Dio and Regex parsing.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "CN",
+  "supportedCountries": [
+    "CN"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "2655cfc4a549ee3e19bbd37467dd864c81ed13c652772cdc403f4c9a35b07523",
+  "originalFile": "sogou action.js",
+  "isEnabled": true
+}

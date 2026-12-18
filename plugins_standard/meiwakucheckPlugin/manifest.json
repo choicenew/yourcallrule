@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "meiwakucheckPlugin",
+  "name": "Meiwaku Check",
+  "version": "6.0.1",
+  "description": "Queries meiwakucheck.com for phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "JP",
+  "supportedCountries": [
+    "JP"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "140b9689d5d318e966f7c9c9c83f81a678b1227a4c85d0bace44b17c699e8c47",
+  "originalFile": "meiwakucheck.js",
+  "isEnabled": true
+}

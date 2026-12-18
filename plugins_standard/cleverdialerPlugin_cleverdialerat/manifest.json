@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "cleverdialerPlugin_cleverdialerat",
+  "name": "Cleverdialer AT (Regex)",
+  "version": "6.2.1",
+  "description": "Queries cleverdialer.at for phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "AT",
+  "supportedCountries": [
+    "AT"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "dc91de1b9b10cd5d6160804665c8af7945af8647ed790e359e4a8bc1dfc4de3c",
+  "originalFile": "cleverdialerat.js",
+  "isEnabled": true
+}

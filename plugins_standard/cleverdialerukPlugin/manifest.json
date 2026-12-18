@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "cleverdialerukPlugin",
+  "name": "Cleverdialer UK (Regex)",
+  "version": "6.2.1",
+  "description": "Queries cleverdialer.co.uk for phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "UK",
+  "supportedCountries": [
+    "UK"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "787aca32a6f7c8401f32ad1b919bfbef644745da1ad5a4d1aa4edba43c29bdff",
+  "originalFile": "cleverdialeruk.js",
+  "isEnabled": true
+}

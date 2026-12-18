@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "doisjerepondrePlugin",
+  "name": "Doisjerepondre.fr (Regex)",
+  "version": "6.1.1",
+  "description": "Queries doisjerepondre.fr for phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "FR",
+  "supportedCountries": [
+    "FR"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "177ba3f75b8e403ae4fe18c9d8e874f5de3456b6752b4e1084071873a9796f8e",
+  "originalFile": "doisjerepondre.js",
+  "isEnabled": true
+}

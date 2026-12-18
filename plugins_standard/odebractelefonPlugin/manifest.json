@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "odebractelefonPlugin",
+  "name": "Odebrac Telefon",
+  "version": "6.0.1",
+  "description": "Queries odebractelefon.pl for phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "PL",
+  "supportedCountries": [
+    "PL"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "8916204bcee9b3acf6ae85efa35cc9215faa3050b2396660be3c7fd8444247b6",
+  "originalFile": "odebractelefon.js",
+  "isEnabled": true
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "slicklyFrPhoneNumberPlugin",
+  "name": "Slick.ly FR (Regex)",
+  "version": "6.2.1",
+  "description": "Queries Slick.ly (FR) for phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "FR",
+  "supportedCountries": [
+    "FR"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "ce9bfa0c50e0cd6ed2c894a178b866dd62ab381b4379d1c54282f4387e8f700e",
+  "originalFile": "slicklyFR.js",
+  "isEnabled": true
+}

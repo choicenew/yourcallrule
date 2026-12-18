@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "cleverdialerdePlugin",
+  "name": "Cleverdialer DE (Regex)",
+  "version": "6.2.1",
+  "description": "Queries cleverdialer.de for phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "DE",
+  "supportedCountries": [
+    "DE"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "a1fba82a122129ba56ec94cca5c5befdd2f30cf545511d282da0b0ccf3589604",
+  "originalFile": "cleverdialerde.js",
+  "isEnabled": true
+}

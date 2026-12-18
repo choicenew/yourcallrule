@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "shouldianswerPlugin",
+  "name": "Should I Answer (Regex)",
+  "version": "1.3.1",
+  "description": "Queries shouldianswer.com for phone number information using direct fetch and regex parsing.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "GLOBAL",
+  "supportedCountries": [
+    "GLOBAL"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "a2845611f23b0fdd4b2be38f89175f23faf9b81f1d339ed3fa5d02028fed7dec",
+  "originalFile": "shouldianswer.js",
+  "isEnabled": true
+}

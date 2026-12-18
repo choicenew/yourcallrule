@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "slicklyTwHkPhoneNumberPlugin",
+  "name": "Slick.ly TW/HK/MO Phone Lookup (Regex)",
+  "version": "6.2.1",
+  "description": "Queries Slick.ly for TW/HK/MO phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "TW",
+  "supportedCountries": [
+    "TW",
+    "HK",
+    "MO"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "b056d1a0025a733c7ffca94cf12964765527aaf0d1ae588f4a6941607b79de2b",
+  "originalFile": "slicklyHK TW MO.js",
+  "isEnabled": true
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "telnaviPlugin_telnavi_new",
+  "name": "Telnavi (Regex)",
+  "version": "6.1.1",
+  "description": "Queries telnavi.jp for phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "JP",
+  "supportedCountries": [
+    "JP"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "e8b5b6c7699c2cade94fb488ec71cd87ffe3d1ea6b27a226e9371eddd2c2694e",
+  "originalFile": "telnavi_new.js",
+  "isEnabled": true
+}

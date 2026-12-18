@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "callfilterPlugin",
+  "name": "Call Filter (Regex)",
+  "version": "6.1.6",
+  "description": "Queries callfilter.app for phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "GLOBAL",
+  "supportedCountries": [
+    "GLOBAL"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "f9e2f4b60bb7a65462267f99f1ef3e0520dc40bebc6c51ce496301cde9e3c1d0",
+  "originalFile": "callfilter.js",
+  "isEnabled": true
+}

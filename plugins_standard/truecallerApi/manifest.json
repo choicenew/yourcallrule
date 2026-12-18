@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "truecallerApi",
+  "name": "Truecaller (API)",
+  "version": "1.2.1",
+  "description": "Truecaller API Lookup via Native RequestChannel",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "GLOBAL",
+  "supportedCountries": [
+    "GLOBAL"
+  ],
+  "strategy": "api",
+  "channels": [
+    "RequestChannel",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": true,
+  "checksumSha256": "ea7e297cdab61cfbb3936d20327900f2e5902fcefb2dda4af2ce521193977510",
+  "originalFile": "truecaller_api.js",
+  "isEnabled": true
+}

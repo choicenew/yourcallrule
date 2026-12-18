@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "usphonebookPhoneNumberPlugin",
+  "name": "USPhonebook Phone Lookup (Regex)",
+  "version": "6.0.1",
+  "description": "Queries usphonebook.com for phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "US",
+  "supportedCountries": [
+    "US"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "71d420a34bd7d776f63f63a41e83529dbcf3079cb9ae41d909c6c90f65cd8ed5",
+  "originalFile": "usphonebook.js",
+  "isEnabled": true
+}

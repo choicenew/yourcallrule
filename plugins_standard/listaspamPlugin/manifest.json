@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "listaspamPlugin",
+  "name": "ListaspamES",
+  "version": "6.0.1",
+  "description": "Queries listaspam.com for phone number information using Regex.",
+  "protocol": "phone_lookup_js",
+  "contentType": "phone_lookup",
+  "entry": "source.js",
+  "countryCode": "ES",
+  "supportedCountries": [
+    "ES"
+  ],
+  "strategy": "direct",
+  "channels": [
+    "httpFetch",
+    "PluginResultChannel",
+    "TestPageChannel",
+    "Log"
+  ],
+  "requiresApiKey": false,
+  "checksumSha256": "32a9deccd5601d30713bc7f9c6774ef8f247429ee2602e7d1b3b4e1856978ce3",
+  "originalFile": "listaspam.js",
+  "isEnabled": true
+}
