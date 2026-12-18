@@ -2639,6 +2639,19 @@
     "subscriptionId": "gb-spam-blocklist"
   },
   {
+    "id": "9b0fd975138be4cfc322be7df7954680",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+447813920550",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "gb-spam-blocklist"
+  },
+  {
     "id": "108b639dc4f1e7d0a67f664a248c916a",
     "name": "Spam Call",
     "ruleType": "phone_rule",
