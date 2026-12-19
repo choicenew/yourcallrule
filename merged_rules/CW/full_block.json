@@ -1,0 +1,15 @@
+[
+  {
+    "id": "17a6a7dc253282e8abf724abb852a408",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+59998430633",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "cw-spam-blocklist"
+  }
+]

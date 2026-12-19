@@ -1,0 +1,15 @@
+[
+  {
+    "id": "31c03ad1e5e3795ad2046010f9433fca",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+5997170633",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "bq-spam-blocklist"
+  }
+]

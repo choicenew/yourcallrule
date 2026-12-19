@@ -1,6 +1,6 @@
 {
   "config_version": "1.0.0",
-  "last_updated": "2026-12-18T14:27:50Z",
+  "last_updated": "2026-12-19T13:38:26Z",
   "update_strategy": {
     "sync_interval_hours": 24,
     "allow_cellular_download": false,
@@ -318,8 +318,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/US/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/US/full_block.json",
-      "checksum_sha256": "463a12c8d9d522dff9a755341a6bbf19e38d4e2b6f93972b23f4f62af3002ac3",
-      "total_rules": 91034,
+      "checksum_sha256": "9f596d3a92b96dc888367584305bdca1df115dd32a6bcbc635b24f480edc4d30",
+      "total_rules": 91200,
       "priority": 3,
       "is_enabled": true
     },
@@ -333,8 +333,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/CA/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/CA/full_block.json",
-      "checksum_sha256": "01a0a5cec76aed37483c361d4b5c124f1ae9701a918d948c2e102882a993879f",
-      "total_rules": 2055,
+      "checksum_sha256": "21755b68c0d59a7741477f74ae6d3a810ec193a504909bb4dbb278507d56cab4",
+      "total_rules": 2064,
       "priority": 3,
       "is_enabled": true
     },
@@ -1398,8 +1398,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/DE/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/DE/full_block.json",
-      "checksum_sha256": "0a0d5d522a080f63702ec021335c46f35f39048664fedebc219df3f8a46d94ca",
-      "total_rules": 3916,
+      "checksum_sha256": "512c1440c86f9f5c780e1715a08f0ba4ef88e8f3904922f86e34415bfa46b7ae",
+      "total_rules": 3927,
       "priority": 3,
       "is_enabled": true
     },
@@ -2154,6 +2154,21 @@
       "is_enabled": true
     },
     {
+      "id": "cw_full_block",
+      "source_id": "cw_full_block",
+      "name": "CW Spam Blocklist Ruleset",
+      "country_code": "CW",
+      "description": "Official and community spam & scam numbers blocklist for CW",
+      "icon_url": "https://flagcdn.com/w80/cw.png",
+      "rule_type": "phone_rule",
+      "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/CW/full_block.json",
+      "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/CW/full_block.json",
+      "checksum_sha256": "60f3af3b6c65bc637dcac59f3b2b9e68acbd7bd1454abea255b9200157a145aa",
+      "total_rules": 1,
+      "priority": 3,
+      "is_enabled": true
+    },
+    {
       "id": "bb_full_block",
       "source_id": "bb_full_block",
       "name": "Barbados Spam Blocklist Ruleset",
@@ -2525,6 +2540,21 @@
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/MD/full_block.json",
       "checksum_sha256": "8169d6bc791487d23ac61b50a3b266757a590c25c542454d9ad9df5d2806c0b6",
       "total_rules": 3,
+      "priority": 3,
+      "is_enabled": true
+    },
+    {
+      "id": "bq_full_block",
+      "source_id": "bq_full_block",
+      "name": "BQ Spam Blocklist Ruleset",
+      "country_code": "BQ",
+      "description": "Official and community spam & scam numbers blocklist for BQ",
+      "icon_url": "https://flagcdn.com/w80/bq.png",
+      "rule_type": "phone_rule",
+      "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/BQ/full_block.json",
+      "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/BQ/full_block.json",
+      "checksum_sha256": "6a25d59d66e64e8f1cce2009eec3c540eebb473f40f308be95512d9264297c93",
+      "total_rules": 1,
       "priority": 3,
       "is_enabled": true
     },
