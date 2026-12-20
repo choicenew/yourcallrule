@@ -4171,5 +4171,18 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "gb-spam-blocklist"
+  },
+  {
+    "id": "cf8b5e7f20a6135935e710779cdac6e9",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+442921469280",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "gb-spam-blocklist"
   }
 ]

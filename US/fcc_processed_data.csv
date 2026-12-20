@@ -2873,7 +2873,7 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +14322422700,Westechs Communications LLC,none,0,+14322422700,telemarketing,1,0,,phone_rule,
 +15045410500,Annette Communications LLC,none,0,+15045410500,telemarketing,1,0,,phone_rule,
 +14506930868,SN Communications inc,none,0,+14506930868,telemarketing,1,0,,phone_rule,
-+17134120992,Spring IT Services LLC,none,0,+17134120992,telemarketing,1,0,,phone_rule,
++12817679070,Spring IT Services LLC,none,0,+12817679070,telemarketing,1,0,,phone_rule,
 +17329244080,Reynwood Communications of NYNJ LLC,none,0,+17329244080,telemarketing,1,0,,phone_rule,
 +12127794188,RoutVox Consulting LLC,none,0,+12127794188,telemarketing,1,0,,phone_rule,
 +14086080099,Telepars Telecommunications Corp,none,0,+14086080099,telemarketing,1,0,,phone_rule,
@@ -9479,3 +9479,4 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +13025331411,Dar Mead LLC,none,0,+13025331411,telemarketing,1,0,,phone_rule,
 +19402609283,WaveCore Data LLC,none,0,+19402609283,telemarketing,1,0,,phone_rule,
 +16893870583,Beay Solutions LLC,none,0,+16893870583,telemarketing,1,0,,phone_rule,
++15416955333,Confera LLC,none,0,+15416955333,telemarketing,1,0,,phone_rule,

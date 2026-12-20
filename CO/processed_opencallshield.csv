@@ -1078,3 +1078,10 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 311095812585,Spam Call,block,3,311095812585,spamlikely,1,1,,phone_rule,opencallshield-co
 03573026549704,Spam Call,block,3,03573026549704,spamlikely,1,1,,phone_rule,opencallshield-co
 3009214412,Spam Call,block,3,3009214412,spamlikely,1,1,,phone_rule,opencallshield-co
+3009234855,Spam Call,block,3,3009234855,spamlikely,1,1,,phone_rule,opencallshield-co
+3009234030,Spam Call,block,3,3009234030,spamlikely,1,1,,phone_rule,opencallshield-co
+3009216267,Spam Call,block,3,3009216267,spamlikely,1,1,,phone_rule,opencallshield-co
+3009214389,Spam Call,block,3,3009214389,spamlikely,1,1,,phone_rule,opencallshield-co
+03573398964000,Spam Call,block,3,03573398964000,spamlikely,1,1,,phone_rule,opencallshield-co
+3009233953,Spam Call,block,3,3009233953,spamlikely,1,1,,phone_rule,opencallshield-co
+38502926202,Spam Call,block,3,38502926202,spamlikely,1,1,,phone_rule,opencallshield-co
