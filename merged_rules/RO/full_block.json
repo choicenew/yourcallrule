@@ -141,5 +141,18 @@
     "count": 2,
     "avatar": "",
     "subscriptionId": "ro-spam-blocklist"
+  },
+  {
+    "id": "9931b5205af14959aeb14f3e94f54cba",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+40744328075",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "ro-spam-blocklist"
   }
 ]

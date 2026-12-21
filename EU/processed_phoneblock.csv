@@ -6485,3 +6485,11 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +4930213092509,PhoneBlock Europe Blocked,block,3,+4930213092509,spamlikely,1,1,,phone_rule,phoneblock-eu
 +494085597513,PhoneBlock Europe Blocked,block,3,+494085597513,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4974557884265,PhoneBlock Europe Blocked,block,3,+4974557884265,spamlikely,1,1,,phone_rule,phoneblock-eu
++4941218964910,PhoneBlock Europe Blocked,block,3,+4941218964910,spamlikely,1,1,,phone_rule,phoneblock-eu
++493040517774,PhoneBlock Europe Blocked,block,3,+493040517774,spamlikely,1,1,,phone_rule,phoneblock-eu
++4921195589732,PhoneBlock Europe Blocked,block,3,+4921195589732,spamlikely,1,1,,phone_rule,phoneblock-eu
++4921195589730,PhoneBlock Europe Blocked,block,3,+4921195589730,spamlikely,1,1,,phone_rule,phoneblock-eu
++493033075928,PhoneBlock Europe Blocked,block,3,+493033075928,spamlikely,1,1,,phone_rule,phoneblock-eu
++49711490218177,PhoneBlock Europe Blocked,block,3,+49711490218177,spamlikely,1,1,,phone_rule,phoneblock-eu
++4989896797948,PhoneBlock Europe Blocked,block,3,+4989896797948,spamlikely,1,1,,phone_rule,phoneblock-eu
++493033075643,PhoneBlock Europe Blocked,block,3,+493033075643,spamlikely,1,1,,phone_rule,phoneblock-eu
