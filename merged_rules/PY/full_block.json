@@ -194114,5 +194114,18 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "py-spam-blocklist"
+  },
+  {
+    "id": "8a3bf212310d45a572e668d7412c98c7",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+595994217113",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "py-spam-blocklist"
   }
 ]
