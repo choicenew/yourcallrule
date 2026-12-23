@@ -2652,6 +2652,19 @@
     "subscriptionId": "gb-spam-blocklist"
   },
   {
+    "id": "b8241033c0abd66ec2c73a38cac72c47",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+443305204660",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "gb-spam-blocklist"
+  },
+  {
     "id": "108b639dc4f1e7d0a67f664a248c916a",
     "name": "Spam Call",
     "ruleType": "phone_rule",
@@ -4177,6 +4190,19 @@
     "name": "Spam Call",
     "ruleType": "phone_rule",
     "phoneNumber": "+442921469280",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "gb-spam-blocklist"
+  },
+  {
+    "id": "49391a65aa71715d8913ac572f33efdc",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+447857051021",
     "labelId": "spamlikely",
     "priority": 3,
     "action": "block",

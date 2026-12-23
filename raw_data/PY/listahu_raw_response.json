@@ -196340,6 +196340,17 @@
       "votno": 0
     },
     {
+      "id": 22829,
+      "numero": "595972260774",
+      "tipo": "SPAM",
+      "screenshot": "/media/denuncias/595972260774_202612221226_1003001059.jpg",
+      "desc": "",
+      "check": false,
+      "added": "2026-12-22T12:26:19.181067-03:00",
+      "votsi": 0,
+      "votno": 0
+    },
+    {
       "id": 18588,
       "numero": "91938794446",
       "tipo": "Extorsión",
@@ -435306,6 +435317,17 @@
       "votno": 0
     },
     {
+      "id": 22829,
+      "numero": "595972260774",
+      "tipo": "SPAM",
+      "screenshot": "/media/denuncias/595972260774_202612221226_1003001059.jpg",
+      "desc": "",
+      "check": false,
+      "added": "2026-12-22T12:26:19.181067-03:00",
+      "votsi": 0,
+      "votno": 0
+    },
+    {
       "id": 18588,
       "numero": "91938794446",
       "tipo": "Extorsión",
@@ -674268,6 +674290,17 @@
       "desc": "El numero 0985153540 pide pago por adelantado de algo inexistente. Es estafa\r\n\r\n0982864941",
       "check": false,
       "added": "2023-07-07T09:42:14.802957-04:00",
+      "votsi": 0,
+      "votno": 0
+    },
+    {
+      "id": 22829,
+      "numero": "595972260774",
+      "tipo": "SPAM",
+      "screenshot": "/media/denuncias/595972260774_202612221226_1003001059.jpg",
+      "desc": "",
+      "check": false,
+      "added": "2026-12-22T12:26:19.181067-03:00",
       "votsi": 0,
       "votno": 0
     },
