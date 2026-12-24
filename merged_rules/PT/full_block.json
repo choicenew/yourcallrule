@@ -63,5 +63,18 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "pt-spam-blocklist"
+  },
+  {
+    "id": "07517f96ff93c8e9b4db6608d5bdddd0",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+351917513430",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "pt-spam-blocklist"
   }
 ]

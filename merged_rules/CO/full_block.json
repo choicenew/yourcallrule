@@ -572,6 +572,32 @@
     "subscriptionId": "co-spam-blocklist"
   },
   {
+    "id": "e6f93aa8180e39e25be23c0747e5836b",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "573287393271",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "co-spam-blocklist"
+  },
+  {
+    "id": "e88ebc0ed65e7f28a0c5611ffb41e4fb",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "573296685716",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "co-spam-blocklist"
+  },
+  {
     "id": "ca16f3f2f5ad26a12dc9cffe4f010ee9",
     "name": "Spam Call",
     "ruleType": "phone_rule",

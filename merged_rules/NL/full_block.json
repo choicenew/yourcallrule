@@ -3874,6 +3874,19 @@
     "subscriptionId": "nl-spam-blocklist"
   },
   {
+    "id": "2fd6463f0dc407d291f7e9116fe2e11e",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "3102863911",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "nl-spam-blocklist"
+  },
+  {
     "id": "8ac1c35bf7e4ce5149d9cd5ada0e7837",
     "name": "Spam Call",
     "ruleType": "phone_rule",

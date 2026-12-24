@@ -1,4 +1,7 @@
 id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subscriptionId
++56443321737,Spam Call (Chile),block,3,+56443321737,spamlikely,1,1,,phone_rule,spamchile-cl
+56443250816,Spam Call (Chile),block,3,56443250816,spamlikely,1,1,,phone_rule,spamchile-cl
++56442625000,Spam Call (Chile),block,3,+56442625000,spamlikely,1,1,,phone_rule,spamchile-cl
 +56952202521,Spam Call (Chile),block,3,+56952202521,spamlikely,1,1,,phone_rule,spamchile-cl
 +00000000,Spam Call (Chile),block,3,+00000000,spamlikely,1,1,,phone_rule,spamchile-cl
 +56444210220,Spam Call (Chile),block,3,+56444210220,spamlikely,1,1,,phone_rule,spamchile-cl

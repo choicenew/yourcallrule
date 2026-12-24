@@ -78,6 +78,19 @@
     "subscriptionId": "at-spam-blocklist"
   },
   {
+    "id": "06a13a8d58b288903037e1012710b01b",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+436889036754",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "at-spam-blocklist"
+  },
+  {
     "id": "672667e4b20e989ab39f99cef8fe9be9",
     "name": "Spam Call",
     "ruleType": "phone_rule",

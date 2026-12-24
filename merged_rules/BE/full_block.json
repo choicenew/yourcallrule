@@ -2145,6 +2145,19 @@
     "subscriptionId": "be-spam-blocklist"
   },
   {
+    "id": "38de49c4a379cc23d690b5633207b728",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "3212243968",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "be-spam-blocklist"
+  },
+  {
     "id": "c4d09acb5178d95e3fca459be47c8b9c",
     "name": "Spam Call",
     "ruleType": "phone_rule",
