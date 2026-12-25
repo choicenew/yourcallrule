@@ -52,6 +52,19 @@
     "subscriptionId": "ec-spam-blocklist"
   },
   {
+    "id": "ee14369c1f479233bdd9906c8a4ac118",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+59344001000",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "ec-spam-blocklist"
+  },
+  {
     "id": "77680c8ee7f5329fd4d4185f6dca904c",
     "name": "Spam Call",
     "ruleType": "phone_rule",

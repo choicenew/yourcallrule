@@ -51972,5 +51972,57 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "faa45961653fd08328300bc11b70311e",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+491631246340",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "b15ae68e51d329183315cf7a6e4de71c",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+493060989314",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "fa00f831befcf61ebff63caf4b673497",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4915259947308",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "ea1d2b081d7a1729d910b3e8c20cdf19",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4922069344687",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
   }
 ]
