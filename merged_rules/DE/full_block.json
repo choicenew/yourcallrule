@@ -52024,5 +52024,18 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "6b4bfcf50b5f836f3932e3c133bf6dbb",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4915888637976",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
   }
 ]

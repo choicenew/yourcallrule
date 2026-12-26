@@ -6598,3 +6598,4 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +493060989314,PhoneBlock Europe Blocked,block,3,+493060989314,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4915259947308,PhoneBlock Europe Blocked,block,3,+4915259947308,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4922069344687,PhoneBlock Europe Blocked,block,3,+4922069344687,spamlikely,1,1,,phone_rule,phoneblock-eu
++4915888637976,PhoneBlock Europe Blocked,block,3,+4915888637976,spamlikely,1,1,,phone_rule,phoneblock-eu

@@ -1108,3 +1108,5 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 3212243968,Spam Call,block,3,3212243968,spamlikely,1,1,,phone_rule,opencallshield-co
 573287393271,Spam Call,block,3,573287393271,spamlikely,1,1,,phone_rule,opencallshield-co
 573296685716,Spam Call,block,3,573296685716,spamlikely,1,1,,phone_rule,opencallshield-co
++351925568930,Spam Call,block,3,+351925568930,spamlikely,1,1,,phone_rule,opencallshield-co
++33610686732,Spam Call,block,3,+33610686732,spamlikely,1,1,,phone_rule,opencallshield-co
