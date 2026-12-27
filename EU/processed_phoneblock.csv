@@ -6599,3 +6599,8 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +4915259947308,PhoneBlock Europe Blocked,block,3,+4915259947308,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4922069344687,PhoneBlock Europe Blocked,block,3,+4922069344687,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4915888637976,PhoneBlock Europe Blocked,block,3,+4915888637976,spamlikely,1,1,,phone_rule,phoneblock-eu
++447537182262,PhoneBlock Europe Blocked,block,3,+447537182262,spamlikely,1,1,,phone_rule,phoneblock-eu
++4921154260841,PhoneBlock Europe Blocked,block,3,+4921154260841,spamlikely,1,1,,phone_rule,phoneblock-eu
++442922643304,PhoneBlock Europe Blocked,block,3,+442922643304,spamlikely,1,1,,phone_rule,phoneblock-eu
++4921130194009,PhoneBlock Europe Blocked,block,3,+4921130194009,spamlikely,1,1,,phone_rule,phoneblock-eu
++4921195588767,PhoneBlock Europe Blocked,block,3,+4921195588767,spamlikely,1,1,,phone_rule,phoneblock-eu

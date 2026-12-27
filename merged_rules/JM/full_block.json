@@ -1,5 +1,18 @@
 [
   {
+    "id": "0d38768c9b56b33f432ba50e84731026",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+18764130215",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "jm-spam-blocklist"
+  },
+  {
     "id": "98399d5d846892f096c87365ffc50cea",
     "name": "Telemarketing",
     "ruleType": "phone_rule",

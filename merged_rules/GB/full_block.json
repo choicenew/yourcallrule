@@ -2678,6 +2678,19 @@
     "subscriptionId": "gb-spam-blocklist"
   },
   {
+    "id": "1dfc8562f694bfc5f7bb86a2af234ae6",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+447888393100",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "gb-spam-blocklist"
+  },
+  {
     "id": "0d0ab65303213c4c3db66cc3407a8810",
     "name": "Spam Call",
     "ruleType": "phone_rule",
@@ -4307,6 +4320,32 @@
     "name": "Spam Call",
     "ruleType": "phone_rule",
     "phoneNumber": "+447857051021",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "gb-spam-blocklist"
+  },
+  {
+    "id": "2f1838f041541b13cfd80f47d48e13c7",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+447537182262",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "gb-spam-blocklist"
+  },
+  {
+    "id": "3006c3969f8e01d48a1bc10781c571cf",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+442922643304",
     "labelId": "spamlikely",
     "priority": 3,
     "action": "block",
