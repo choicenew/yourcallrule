@@ -6604,3 +6604,4 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +442922643304,PhoneBlock Europe Blocked,block,3,+442922643304,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4921130194009,PhoneBlock Europe Blocked,block,3,+4921130194009,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4921195588767,PhoneBlock Europe Blocked,block,3,+4921195588767,spamlikely,1,1,,phone_rule,phoneblock-eu
++493040719455,PhoneBlock Europe Blocked,block,3,+493040719455,spamlikely,1,1,,phone_rule,phoneblock-eu

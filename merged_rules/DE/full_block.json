@@ -52076,5 +52076,18 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "cda9e270abd4e29c86c7aea8328d895b",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+493040719455",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
   }
 ]
