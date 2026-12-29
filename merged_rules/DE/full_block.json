@@ -52089,5 +52089,44 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "f084f3b9c814da98a993930ba466de8f",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+491632985551",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "9ad915ab954b82b2c97849809ba19470",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4922157279377",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "eab28a84fe0bdac97c82aab74c5ed7c5",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4972118121000",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
   }
 ]
