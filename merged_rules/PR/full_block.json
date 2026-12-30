@@ -52,19 +52,6 @@
     "subscriptionId": "pr-spam-blocklist"
   },
   {
-    "id": "713b34c6686c9d7c2f20fef8b9d999cd",
-    "name": "Telemarketing",
-    "ruleType": "phone_rule",
-    "phoneNumber": "+17879995050",
-    "labelId": "telemarketing",
-    "priority": 3,
-    "action": "block",
-    "isEnabled": 1,
-    "count": 2,
-    "avatar": "",
-    "subscriptionId": "pr-spam-blocklist"
-  },
-  {
     "id": "a9d32c105447e9b40dbe209ab4507c0e",
     "name": "Robocall",
     "ruleType": "phone_rule",

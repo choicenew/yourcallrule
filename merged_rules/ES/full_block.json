@@ -546,6 +546,45 @@
     "subscriptionId": "es-spam-blocklist"
   },
   {
+    "id": "de648f3ef7f0285a864bdb90e06327cb",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "34647079508",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "es-spam-blocklist"
+  },
+  {
+    "id": "787b938943ef972b0e0fc800c69038d4",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "34621897672",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "es-spam-blocklist"
+  },
+  {
+    "id": "e8dbb6a72165d176c2a362f7ca3b4eaa",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "34917379776",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "es-spam-blocklist"
+  },
+  {
     "id": "15718adfbaaa4618682edf3a409bc949",
     "name": "Spam Call",
     "ruleType": "phone_rule",

@@ -206,5 +206,18 @@
     "count": 2,
     "avatar": "",
     "subscriptionId": "nz-spam-blocklist"
+  },
+  {
+    "id": "7fef59a89b6e2a2f1b1b5ef6315b70b1",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "647079508",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "nz-spam-blocklist"
   }
 ]

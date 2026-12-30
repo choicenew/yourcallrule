@@ -52128,5 +52128,31 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "4221b22ff9b163a1b1a76b8a68bbbf62",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+494067047977",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "722fc8f42313508ba1a1540f47af7f94",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+494068879699",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
   }
 ]

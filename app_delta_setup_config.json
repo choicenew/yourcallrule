@@ -1,6 +1,6 @@
 {
   "config_version": "1.0.0",
-  "last_updated": "2026-12-29T16:02:18Z",
+  "last_updated": "2026-12-30T15:38:09Z",
   "update_strategy": {
     "sync_interval_hours": 24,
     "allow_cellular_download": false,
@@ -318,8 +318,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/US/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/US/full_block.json",
-      "checksum_sha256": "805e7182a4fa36cbadfab71ebf718eb5a7394c3197b86ce5e4d8e69ef1be08cf",
-      "total_rules": 91708,
+      "checksum_sha256": "a8f06c0229110f3a73e672819d7c63e61c6f161a291ab4051bf1c5c42282a8ac",
+      "total_rules": 91934,
       "priority": 3,
       "is_enabled": true
     },
@@ -333,8 +333,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/CA/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/CA/full_block.json",
-      "checksum_sha256": "da49b2e9b81111a9d57be799250d4131ffb498924d8362f4f0098b4b69d9b111",
-      "total_rules": 2035,
+      "checksum_sha256": "407ed089d99cd2323d75d4384e7127134fe9fd1f9043e0f6bc730f28ec632496",
+      "total_rules": 2014,
       "priority": 3,
       "is_enabled": true
     },
@@ -363,8 +363,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/PR/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/PR/full_block.json",
-      "checksum_sha256": "1fe44670ef372ba46f7a000edae802d76fa02095e3059e24ad221625adbd6b6f",
-      "total_rules": 61,
+      "checksum_sha256": "fbae6c464f4dbd387e59a7f64df8a9467a6d2431ae19b2bb0d8411b28087ec1d",
+      "total_rules": 60,
       "priority": 3,
       "is_enabled": true
     },
@@ -380,21 +380,6 @@
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/DO/full_block.json",
       "checksum_sha256": "d68661e507e9553fc28a23abacae803cc260c68b6934f923793f2868413976b0",
       "total_rules": 22,
-      "priority": 3,
-      "is_enabled": true
-    },
-    {
-      "id": "bs_full_block",
-      "source_id": "bs_full_block",
-      "name": "Bahamas Spam Blocklist Ruleset",
-      "country_code": "BS",
-      "description": "Spam and scam call blocklist for Bahamas",
-      "icon_url": "https://flagcdn.com/w80/bs.png",
-      "rule_type": "phone_rule",
-      "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/BS/full_block.json",
-      "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/BS/full_block.json",
-      "checksum_sha256": "3ab5bd2a7719376430a0e89de8f1cab82f38ca2cd9c5a2d7127f93f0fc381def",
-      "total_rules": 3,
       "priority": 3,
       "is_enabled": true
     },
@@ -468,8 +453,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/ES/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/ES/full_block.json",
-      "checksum_sha256": "de96c6fc6df8604a779e9735989133f312edcc279d86ca29be1f9fd4cbc40ea5",
-      "total_rules": 47,
+      "checksum_sha256": "707af1c2800c71b7bb4db575d9c8e75d66f3c907aaec1c3d59fcce7bc4e51eff",
+      "total_rules": 50,
       "priority": 3,
       "is_enabled": true
     },
@@ -513,8 +498,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/GB/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/GB/full_block.json",
-      "checksum_sha256": "a369f27b4d0048da093aa643b1db209bc669753ed49157a8dcc6a9de50fa7580",
-      "total_rules": 335,
+      "checksum_sha256": "3b59edd169fb4fb9265b24845ae1d0c02c7f886418ca3e43c900a6038f02ad67",
+      "total_rules": 336,
       "priority": 3,
       "is_enabled": true
     },
@@ -603,8 +588,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/NZ/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/NZ/full_block.json",
-      "checksum_sha256": "97504f8fd7f9caaa7fcc01616f88121391612b1dd718b48737c49489302f23b6",
-      "total_rules": 16,
+      "checksum_sha256": "29b3205b0c81f7e5c125df6e73b81923037b5c5915bee5c6ebd7e284f2a79429",
+      "total_rules": 17,
       "priority": 3,
       "is_enabled": true
     },
@@ -1398,8 +1383,8 @@
       "rule_type": "phone_rule",
       "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/DE/full_block.json",
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/DE/full_block.json",
-      "checksum_sha256": "2b6e99de2df1e5f868e83f8078aaa3e3c6910ed8f2e2ec49dcdbd31d8b2bd2d8",
-      "total_rules": 4010,
+      "checksum_sha256": "5d92a98e467481773d48235b401a97f63f59b2a8168d8393bf3bf1943b9b86d2",
+      "total_rules": 4012,
       "priority": 3,
       "is_enabled": true
     },
@@ -2720,6 +2705,21 @@
       "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/LC/full_block.json",
       "checksum_sha256": "9095785289ff522f3aa3d692c841de01af91df2d2b170ce2507a94785cf83894",
       "total_rules": 1,
+      "priority": 3,
+      "is_enabled": true
+    },
+    {
+      "id": "bs_full_block",
+      "source_id": "bs_full_block",
+      "name": "Bahamas Spam Blocklist Ruleset",
+      "country_code": "BS",
+      "description": "Spam and scam call blocklist for Bahamas",
+      "icon_url": "https://flagcdn.com/w80/bs.png",
+      "rule_type": "phone_rule",
+      "full_download_url": "https://raw.githubusercontent.com/choicenew/yourcallrule/main/merged_rules/BS/full_block.json",
+      "cdn_download_url": "https://cdn.jsdelivr.net/gh/choicenew/yourcallrule@main/merged_rules/BS/full_block.json",
+      "checksum_sha256": "8c67ac8b1cea39647410608c1898a5210a8bd75203f075f162c7ef3b376b53a3",
+      "total_rules": 2,
       "priority": 3,
       "is_enabled": true
     },

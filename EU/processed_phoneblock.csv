@@ -6608,3 +6608,6 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +491632985551,PhoneBlock Europe Blocked,block,3,+491632985551,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4922157279377,PhoneBlock Europe Blocked,block,3,+4922157279377,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4972118121000,PhoneBlock Europe Blocked,block,3,+4972118121000,spamlikely,1,1,,phone_rule,phoneblock-eu
++494067047977,PhoneBlock Europe Blocked,block,3,+494067047977,spamlikely,1,1,,phone_rule,phoneblock-eu
++494068879699,PhoneBlock Europe Blocked,block,3,+494068879699,spamlikely,1,1,,phone_rule,phoneblock-eu
++447441910928,PhoneBlock Europe Blocked,block,3,+447441910928,spamlikely,1,1,,phone_rule,phoneblock-eu

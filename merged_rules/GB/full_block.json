@@ -4353,5 +4353,18 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "gb-spam-blocklist"
+  },
+  {
+    "id": "2003a068706a8224889105a0333c8095",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+447441910928",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "gb-spam-blocklist"
   }
 ]
