@@ -6611,3 +6611,7 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +494067047977,PhoneBlock Europe Blocked,block,3,+494067047977,spamlikely,1,1,,phone_rule,phoneblock-eu
 +494068879699,PhoneBlock Europe Blocked,block,3,+494068879699,spamlikely,1,1,,phone_rule,phoneblock-eu
 +447441910928,PhoneBlock Europe Blocked,block,3,+447441910928,spamlikely,1,1,,phone_rule,phoneblock-eu
++4921195588735,PhoneBlock Europe Blocked,block,3,+4921195588735,spamlikely,1,1,,phone_rule,phoneblock-eu
++4921195588738,PhoneBlock Europe Blocked,block,3,+4921195588738,spamlikely,1,1,,phone_rule,phoneblock-eu
++4920994729800,PhoneBlock Europe Blocked,block,3,+4920994729800,spamlikely,1,1,,phone_rule,phoneblock-eu
++4915569524846,PhoneBlock Europe Blocked,block,3,+4915569524846,spamlikely,1,1,,phone_rule,phoneblock-eu

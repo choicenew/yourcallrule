@@ -39,19 +39,6 @@
     "subscriptionId": "pr-spam-blocklist"
   },
   {
-    "id": "1a8e1c94cef02a5d541dbbe599e3d80c",
-    "name": "Telemarketing",
-    "ruleType": "phone_rule",
-    "phoneNumber": "+17877885303",
-    "labelId": "telemarketing",
-    "priority": 3,
-    "action": "block",
-    "isEnabled": 1,
-    "count": 2,
-    "avatar": "",
-    "subscriptionId": "pr-spam-blocklist"
-  },
-  {
     "id": "a9d32c105447e9b40dbe209ab4507c0e",
     "name": "Robocall",
     "ruleType": "phone_rule",
