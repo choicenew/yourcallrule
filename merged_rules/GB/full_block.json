@@ -2691,6 +2691,19 @@
     "subscriptionId": "gb-spam-blocklist"
   },
   {
+    "id": "02d496e3f52a24d16d883884d5af930b",
+    "name": "Telemarketing",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+442080502986",
+    "labelId": "telemarketing",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 2,
+    "avatar": "",
+    "subscriptionId": "gb-spam-blocklist"
+  },
+  {
     "id": "0d0ab65303213c4c3db66cc3407a8810",
     "name": "Spam Call",
     "ruleType": "phone_rule",
