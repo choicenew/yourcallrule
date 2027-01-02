@@ -52206,5 +52206,83 @@
     "count": 1,
     "avatar": "",
     "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "6e2f6d07e7c369dd5893c37f9e5b4d30",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4921130194027",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "0328b22571b198ddcce3d4a397ee1b2e",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4921130194031",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "bb7d86c233bfe2b96fb832a374062241",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4921130194018",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "ee95137da35fc6af1f9ca9bd387c9d5f",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4930318746012",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "46a5c5c00d159dbe641b7f70ed54bc28",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4917613624328",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
+  },
+  {
+    "id": "96386d950bf95a77fe94b0947551871f",
+    "name": "Spam Call",
+    "ruleType": "phone_rule",
+    "phoneNumber": "+4940756747175",
+    "labelId": "spamlikely",
+    "priority": 3,
+    "action": "block",
+    "isEnabled": 1,
+    "count": 1,
+    "avatar": "",
+    "subscriptionId": "de-spam-blocklist"
   }
 ]

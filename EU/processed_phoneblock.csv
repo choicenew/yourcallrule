@@ -6615,3 +6615,9 @@ id,name,action,priority,phoneNumber,labelId,isEnabled,count,avatar,ruleType,subs
 +4921195588738,PhoneBlock Europe Blocked,block,3,+4921195588738,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4920994729800,PhoneBlock Europe Blocked,block,3,+4920994729800,spamlikely,1,1,,phone_rule,phoneblock-eu
 +4915569524846,PhoneBlock Europe Blocked,block,3,+4915569524846,spamlikely,1,1,,phone_rule,phoneblock-eu
++4921130194027,PhoneBlock Europe Blocked,block,3,+4921130194027,spamlikely,1,1,,phone_rule,phoneblock-eu
++4921130194031,PhoneBlock Europe Blocked,block,3,+4921130194031,spamlikely,1,1,,phone_rule,phoneblock-eu
++4921130194018,PhoneBlock Europe Blocked,block,3,+4921130194018,spamlikely,1,1,,phone_rule,phoneblock-eu
++4930318746012,PhoneBlock Europe Blocked,block,3,+4930318746012,spamlikely,1,1,,phone_rule,phoneblock-eu
++4917613624328,PhoneBlock Europe Blocked,block,3,+4917613624328,spamlikely,1,1,,phone_rule,phoneblock-eu
++4940756747175,PhoneBlock Europe Blocked,block,3,+4940756747175,spamlikely,1,1,,phone_rule,phoneblock-eu
